@@ -49,8 +49,35 @@ pub struct Approval {
 
 pub const APPROVAL_SCHEMA: &str = "keel.approval/1";
 
-fn log_path(paths: &Paths, slug: &str) -> PathBuf {
-    Spec::dir(paths, slug).join("approvals.jsonl")
+/// A directory the runtime holds approval logs in, one `<slug>.jsonl` each,
+/// writable only by a user the agent isn't (ADR 0003). While it is set, the
+/// workspace log, which the agent can write, is neither read nor written.
+#[cfg_attr(test, allow(dead_code))]
+pub const RUNTIME_APPROVALS_ENV: &str = "KEEL_RUNTIME_APPROVALS";
+/// Who is deciding, as the runtime knows them. Honoured only alongside
+/// `RUNTIME_APPROVALS_ENV`: in a sandbox, git's `user.name` is the agent's too.
+pub const APPROVER_ENV: &str = "KEEL_APPROVER";
+
+/// Unset for in-crate unit tests, for the reason `chain::sink_path` gives:
+/// a moor sandbox always sets it, and fixtures must not write there.
+#[cfg(not(test))]
+fn runtime_dir() -> Option<PathBuf> {
+    std::env::var_os(RUNTIME_APPROVALS_ENV).filter(|v| !v.is_empty()).map(PathBuf::from)
+}
+
+#[cfg(test)]
+fn runtime_dir() -> Option<PathBuf> {
+    None
+}
+
+/// The runtime's log for a spec, when a runtime holds them.
+pub fn runtime_log(slug: &str) -> Option<PathBuf> {
+    runtime_dir().map(|d| d.join(format!("{slug}.jsonl")))
+}
+
+/// The one log a spec's decisions are read from and appended to.
+pub fn log_path(paths: &Paths, slug: &str) -> PathBuf {
+    runtime_log(slug).unwrap_or_else(|| Spec::dir(paths, slug).join("approvals.jsonl"))
 }
 
 /// The artefact a stage signs off on.
@@ -181,15 +208,21 @@ fn record_with(
         (approval.brief_hash, approval.brief_at, approval.reviewable_lines) = (Some(hash), at, lines);
     }
     let path = log_path(paths, slug);
-    std::fs::create_dir_all(path.parent().unwrap())?;
+    // A runtime's directory is its own to make: creating it here would turn
+    // "never set up" into a log anyone can write.
+    if runtime_dir().is_none() {
+        std::fs::create_dir_all(path.parent().unwrap())?;
+    }
     let line = serde_json::to_string(&approval)?;
     // Append-only: a decision log you can rewrite is not a decision log.
     use std::io::Write;
     let mut f = std::fs::OpenOptions::new().create(true).append(true).open(&path)
         .with_context(|| format!("appending to {}", path.display()))?;
-    writeln!(f, "{line}")?;
+    writeln!(f, "{line}").with_context(|| format!("appending to {}", path.display()))?;
     let judged = approval.stage.starts_with("judge:");
-    crate::chain::record(&path, if judged { "judgement" } else { "approval" }, serde_json::json!({
+    // Located by the spec directory, not the log: `chain::record` finds the
+    // repository above the path it is given, and a runtime's log has none.
+    crate::chain::record(&Spec::dir(paths, slug), if judged { "judgement" } else { "approval" }, serde_json::json!({
         "spec": slug,
         "stage": approval.stage,
         "decision": approval.decision,
@@ -326,7 +359,13 @@ pub fn standing_json(s: &Standing) -> serde_json::Value {
 }
 
 /// Whoever git thinks is working here; the record needs a name against it.
+/// Under a runtime, the runtime's name for them comes first.
 fn current_user(paths: &Paths) -> String {
+    if runtime_dir().is_some()
+        && let Some(name) = std::env::var(APPROVER_ENV).ok().filter(|n| !n.trim().is_empty())
+    {
+        return name;
+    }
     let out = std::process::Command::new("git")
         .args(["config", "user.name"])
         .current_dir(&paths.repo)

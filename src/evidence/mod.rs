@@ -35,6 +35,15 @@ pub fn export(paths: &Paths, run: &Run, out_dir: Option<&Path>, chain: Option<&P
     if spec_dir.is_dir() {
         collect_dir(&spec_dir, spec_dir.parent().unwrap_or(&spec_dir), &mut members)?;
     }
+    // Under a runtime the decisions that counted are the runtime's log, not
+    // whatever the workspace holds under the same name.
+    if let Some(log) = crate::approval::runtime_log(&run.meta.spec) {
+        let name = format!("{}/approvals.jsonl", run.meta.spec);
+        members.retain(|(p, _)| *p != name);
+        if let Ok(bytes) = std::fs::read(&log) {
+            members.push((name, bytes));
+        }
+    }
     // The steering the agent actually saw.
     let steering = paths.steering();
     if steering.is_dir() {

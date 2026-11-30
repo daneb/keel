@@ -1,0 +1,20 @@
+     5      0  .keel/chain.jsonl
+     1      1  .keel/lesson-usage.json
+     2      0  .keel/runs/2026-11-30-000/evidence/build.txt
+     2      0  .keel/runs/2026-11-30-000/evidence/lint.txt
+    82      0  .keel/runs/2026-11-30-000/evidence/oracles.json
+   155      0  .keel/runs/2026-11-30-000/evidence/test.txt
+     9      0  .keel/runs/2026-11-30-000/run.json
+    18      0  .keel/runs/2026-11-30-000/trajectory.jsonl
+     2      0  .keel/specs/runtime-held-approvals/approvals.jsonl
+    95      0  .keel/specs/runtime-held-approvals/gates/G1.json
+   125      0  .keel/specs/runtime-held-approvals/plan.md
+     1      1  .keel/specs/runtime-held-approvals/spec.md
+    34      0  .keel/specs/runtime-held-approvals/tasks.md
+    61      0  docs/decisions/0003-runtime-held-approvals.md
+    46      5  src/approval.rs
+     1      1  src/cmd/approve.rs
+     9      0  src/evidence/mod.rs
+   200      0  tests/runtime_approvals.rs
+
+18 file(s), +848 -8 (856 lines of churn) against 6977c5345d9c150fdd8509e93b150d7405f1c6a2

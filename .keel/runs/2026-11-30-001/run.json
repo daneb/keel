@@ -1,0 +1,11 @@
+{
+  "schema": "keel.run/1",
+  "id": "2026-11-30-001",
+  "spec": "runtime-held-approvals",
+  "keel_version": "0.10.0",
+  "store_hash": "0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2",
+  "started_at": "2026-11-30T06:38:31.427972+02:00",
+  "finished_at": "2026-11-30T06:41:37.099372+02:00",
+  "verdict": "fail",
+  "base_commit": "6977c5345d9c150fdd8509e93b150d7405f1c6a2"
+}
