@@ -116,7 +116,7 @@ pub fn run(
         recorded.by,
         crate::hashing::short(&recorded.artefact_hash)
     );
-    println!("  recorded in {}", paths.rel(&crate::spec::Spec::dir(&paths, &slug).join("approvals.jsonl")).display());
+    println!("  recorded in {}", paths.rel(&approval::log_path(&paths, &slug)).display());
     Ok(0)
 }
 

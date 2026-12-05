@@ -1,0 +1,2541 @@
+diff --git a/.keel/chain.jsonl b/.keel/chain.jsonl
+index ce932a9..bece35b 100644
+--- a/.keel/chain.jsonl
++++ b/.keel/chain.jsonl
+@@ -147,3 +147,11 @@
+ {"schema":"keel.chain/1","seq":147,"ts":"2026-11-02T13:15:09.898062+02:00","kind":"gate","writer":"in-process","data":{"gate":"G3","run":"2026-11-02-004","sha256":"5c4514d18878f98ce5e042b5f3fbdba0b1aeede417e65879273ccbe854db7a00","spec":"rustls-advisories","verdict":"fail"},"prev_hash":"8f7dd035b046aac27158c344f925ad7d202801fbd96c2af793826c6cf9317b27","hash":"6152a84458b59eb0d84fa333ee3c0f8fbca915378db45d9f2db69e283085db88"}
+ {"schema":"keel.chain/1","seq":148,"ts":"2026-11-02T13:15:09.906288+02:00","kind":"run_end","writer":"in-process","data":{"run":"2026-11-02-003","trajectory_sha256":"120acf1574162cba663f3339d320817a9070fb809d021f59f3774a969468b1d2","verdict":"fail"},"prev_hash":"6152a84458b59eb0d84fa333ee3c0f8fbca915378db45d9f2db69e283085db88","hash":"2cf12850695864ef3ab02fcf1aabc19f88163b9f8b157710fa0d165efed8ac30"}
+ {"schema":"keel.chain/1","seq":149,"ts":"2026-11-21T18:53:35.063154+02:00","kind":"gate","writer":"in-process","data":{"gate":"G0","run":"2026-11-21-000","sha256":"08aa1ecd5ccc23413f0af92f322a9932a299540a4e54a119419306ec43fb158b","spec":"runtime-held-approvals","verdict":"pass"},"prev_hash":"2cf12850695864ef3ab02fcf1aabc19f88163b9f8b157710fa0d165efed8ac30","hash":"0d37a153e32375adf912633ab3fbe88e9d9dc5d5934def4b228070858fd7c0b5"}
++{"schema":"keel.chain/1","seq":150,"ts":"2026-11-30T06:09:08.818672+02:00","kind":"approval","writer":"in-process","data":{"artefact_hash":"3fc486e11729eea3d97c1a9fc62e4fed60f45970cc3deaeb6ce78d91ebc16b97","by":"Dane Balia","decision":"approved","spec":"runtime-held-approvals","stage":"spec"},"prev_hash":"0d37a153e32375adf912633ab3fbe88e9d9dc5d5934def4b228070858fd7c0b5","hash":"9ce8697f97bbabc8c617d2fe15f74329f796add6c8afa300e0b4cbd87ce5ea6f"}
++{"schema":"keel.chain/1","seq":151,"ts":"2026-11-30T06:24:03.744842+02:00","kind":"gate","writer":"in-process","data":{"gate":"G1","run":"2026-11-30-000","sha256":"3ec13338efb41aa464260bb90e16b5b8566f95045409e7bdbee7dad267f08b21","spec":"runtime-held-approvals","verdict":"fail"},"prev_hash":"9ce8697f97bbabc8c617d2fe15f74329f796add6c8afa300e0b4cbd87ce5ea6f","hash":"06a1c09b313d022e56a818084a67b6244fd755baca4fac0a0f03cdf54ed93072"}
++{"schema":"keel.chain/1","seq":152,"ts":"2026-11-30T06:24:08.368987+02:00","kind":"gate","writer":"in-process","data":{"gate":"G1","run":"2026-11-30-000","sha256":"0d6666a497707c3b052a1e808f7f0d8f976f4a1ac8ce2d9e03b3773142f8cb56","spec":"runtime-held-approvals","verdict":"pass"},"prev_hash":"06a1c09b313d022e56a818084a67b6244fd755baca4fac0a0f03cdf54ed93072","hash":"71c07f8921b5ab11ce43505253ed10083a7fb97ecbc66f63f7ebc9f91a6caafe"}
++{"schema":"keel.chain/1","seq":153,"ts":"2026-11-30T06:28:56.389842+02:00","kind":"approval","writer":"in-process","data":{"artefact_hash":"9624136f5ad93d31dff17b46361a14ac14552062916a73804ed3f895d43c623b","by":"Dane Balia","decision":"approved","spec":"runtime-held-approvals","stage":"plan"},"prev_hash":"71c07f8921b5ab11ce43505253ed10083a7fb97ecbc66f63f7ebc9f91a6caafe","hash":"2fc73d7d14b2b85b5dbed995c80a55e70a8340ffcc152b416e805fe8219a67ea"}
++{"schema":"keel.chain/1","seq":154,"ts":"2026-11-30T06:34:31.585406+02:00","kind":"run_start","writer":"in-process","data":{"run":"2026-11-30-000","spec":"runtime-held-approvals","task":null},"prev_hash":"2fc73d7d14b2b85b5dbed995c80a55e70a8340ffcc152b416e805fe8219a67ea","hash":"e7ce12c52c743b27691c66078bda7acf6d37614d95230e69c65cedd62f33c3c0"}
++{"schema":"keel.chain/1","seq":155,"ts":"2026-11-30T06:37:35.784324+02:00","kind":"gate","writer":"in-process","data":{"gate":"G2","run":"2026-11-30-001","sha256":"a247d1d6f276c07673ee62c7b1345b8638d81ccc08c8c3309a67275823c2c704","spec":"runtime-held-approvals","verdict":"fail"},"prev_hash":"e7ce12c52c743b27691c66078bda7acf6d37614d95230e69c65cedd62f33c3c0","hash":"7ff403dcf943f4d5efcc71070f33df049be0d0e76d3d5f45848b217778f7400e"}
++{"schema":"keel.chain/1","seq":156,"ts":"2026-11-30T06:37:35.784729+02:00","kind":"run_end","writer":"in-process","data":{"run":"2026-11-30-000","trajectory_sha256":"4903285dcb1b924dfa8c2d08063858875b5f129c5579226795579dcdc0153a3f","verdict":"fail"},"prev_hash":"7ff403dcf943f4d5efcc71070f33df049be0d0e76d3d5f45848b217778f7400e","hash":"7931b28164f3374fb2ea26d7f2e55e006cb3d7d7e0cfdde39c092d8cb60e6dc4"}
++{"schema":"keel.chain/1","seq":157,"ts":"2026-11-30T06:38:31.428860+02:00","kind":"run_start","writer":"in-process","data":{"run":"2026-11-30-001","spec":"runtime-held-approvals","task":null},"prev_hash":"7931b28164f3374fb2ea26d7f2e55e006cb3d7d7e0cfdde39c092d8cb60e6dc4","hash":"9fead66ca27c7f3259e49374bf32a93dcefaf4443513d498239cad4a231e31f8"}
+diff --git a/.keel/lesson-usage.json b/.keel/lesson-usage.json
+index cb2d594..a36e140 100644
+--- a/.keel/lesson-usage.json
++++ b/.keel/lesson-usage.json
+@@ -1,12 +1,12 @@
+ {
+   "injected": {
+-    "L-0001": "2026-11-04",
++    "L-0001": "2026-11-30",
+     "L-0002": "2026-08-22",
+     "L-0003": "2026-08-22"
+   },
+   "fired": {
+-    "L-0002": "2026-11-04",
+-    "L-0003": "2026-11-04",
++    "L-0002": "2026-11-30",
++    "L-0003": "2026-11-30",
+     "L-0004": "2026-01-15"
+   }
+ }
+diff --git a/.keel/specs/runtime-held-approvals/spec.md b/.keel/specs/runtime-held-approvals/spec.md
+index 700985b..201a8ac 100644
+--- a/.keel/specs/runtime-held-approvals/spec.md
++++ b/.keel/specs/runtime-held-approvals/spec.md
+@@ -2,7 +2,7 @@
+ id: SPEC-0024
+ slug: runtime-held-approvals
+ schema: keel.spec/1
+-status: draft
++status: approved
+ scope:
+ - src/approval.rs
+ - src/cmd/approve.rs
+diff --git a/src/approval.rs b/src/approval.rs
+index 24b17bd..b30075b 100644
+--- a/src/approval.rs
++++ b/src/approval.rs
+@@ -49,8 +49,37 @@ pub struct Approval {
+ 
+ pub const APPROVAL_SCHEMA: &str = "keel.approval/1";
+ 
+-fn log_path(paths: &Paths, slug: &str) -> PathBuf {
+-    Spec::dir(paths, slug).join("approvals.jsonl")
++/// Names a directory the runtime holds approval logs in, one `<slug>.jsonl`
++/// each (ADR 0003). The agent shares the working tree, so a log there is one
++/// it can write; the runtime makes this directory writable only by a user
++/// the agent isn't. keel reads and writes nothing else while it is set.
++#[cfg_attr(test, allow(dead_code))]
++pub const RUNTIME_APPROVALS_ENV: &str = "KEEL_RUNTIME_APPROVALS";
++/// Who is deciding, as the runtime knows them. Honoured only alongside
++/// `RUNTIME_APPROVALS_ENV`: inside a sandbox git's `user.name` is whatever
++/// the runtime forwarded, which is exactly what the agent can claim too.
++pub const APPROVER_ENV: &str = "KEEL_APPROVER";
++
++/// Unset for in-crate unit tests, for the reason `chain::sink_path` gives:
++/// a moor sandbox always sets it, and fixtures must not write there.
++#[cfg(not(test))]
++fn runtime_dir() -> Option<PathBuf> {
++    std::env::var_os(RUNTIME_APPROVALS_ENV).filter(|v| !v.is_empty()).map(PathBuf::from)
++}
++
++#[cfg(test)]
++fn runtime_dir() -> Option<PathBuf> {
++    None
++}
++
++/// The runtime's log for a spec, when a runtime holds them.
++pub fn runtime_log(slug: &str) -> Option<PathBuf> {
++    runtime_dir().map(|d| d.join(format!("{slug}.jsonl")))
++}
++
++/// The one log a spec's decisions are read from and appended to.
++pub fn log_path(paths: &Paths, slug: &str) -> PathBuf {
++    runtime_log(slug).unwrap_or_else(|| Spec::dir(paths, slug).join("approvals.jsonl"))
+ }
+ 
+ /// The artefact a stage signs off on.
+@@ -181,15 +210,21 @@ fn record_with(
+         (approval.brief_hash, approval.brief_at, approval.reviewable_lines) = (Some(hash), at, lines);
+     }
+     let path = log_path(paths, slug);
+-    std::fs::create_dir_all(path.parent().unwrap())?;
++    // A runtime's directory is the runtime's to make. Creating it here would
++    // turn "the runtime never set this up" into a log anyone can write.
++    if runtime_dir().is_none() {
++        std::fs::create_dir_all(path.parent().unwrap())?;
++    }
+     let line = serde_json::to_string(&approval)?;
+     // Append-only: a decision log you can rewrite is not a decision log.
+     use std::io::Write;
+     let mut f = std::fs::OpenOptions::new().create(true).append(true).open(&path)
+         .with_context(|| format!("appending to {}", path.display()))?;
+-    writeln!(f, "{line}")?;
++    writeln!(f, "{line}").with_context(|| format!("appending to {}", path.display()))?;
+     let judged = approval.stage.starts_with("judge:");
+-    crate::chain::record(&path, if judged { "judgement" } else { "approval" }, serde_json::json!({
++    // Located by the spec directory, not the log: `chain::record` finds the
++    // repository above the path it is given, and a runtime's log has none.
++    crate::chain::record(&Spec::dir(paths, slug), if judged { "judgement" } else { "approval" }, serde_json::json!({
+         "spec": slug,
+         "stage": approval.stage,
+         "decision": approval.decision,
+@@ -326,7 +361,13 @@ pub fn standing_json(s: &Standing) -> serde_json::Value {
+ }
+ 
+ /// Whoever git thinks is working here; the record needs a name against it.
++/// Under a runtime, the runtime's name for them comes first.
+ fn current_user(paths: &Paths) -> String {
++    if runtime_dir().is_some()
++        && let Some(name) = std::env::var(APPROVER_ENV).ok().filter(|n| !n.trim().is_empty())
++    {
++        return name;
++    }
+     let out = std::process::Command::new("git")
+         .args(["config", "user.name"])
+         .current_dir(&paths.repo)
+diff --git a/src/cmd/approve.rs b/src/cmd/approve.rs
+index 47ea65f..b4776be 100644
+--- a/src/cmd/approve.rs
++++ b/src/cmd/approve.rs
+@@ -116,7 +116,7 @@ pub fn run(
+         recorded.by,
+         crate::hashing::short(&recorded.artefact_hash)
+     );
+-    println!("  recorded in {}", paths.rel(&crate::spec::Spec::dir(&paths, &slug).join("approvals.jsonl")).display());
++    println!("  recorded in {}", paths.rel(&approval::log_path(&paths, &slug)).display());
+     Ok(0)
+ }
+ 
+diff --git a/src/evidence/mod.rs b/src/evidence/mod.rs
+index abd2d7a..790da4c 100644
+--- a/src/evidence/mod.rs
++++ b/src/evidence/mod.rs
+@@ -35,6 +35,15 @@ pub fn export(paths: &Paths, run: &Run, out_dir: Option<&Path>, chain: Option<&P
+     if spec_dir.is_dir() {
+         collect_dir(&spec_dir, spec_dir.parent().unwrap_or(&spec_dir), &mut members)?;
+     }
++    // Under a runtime the decisions that counted are the runtime's log, not
++    // whatever the workspace holds under the same name.
++    if let Some(log) = crate::approval::runtime_log(&run.meta.spec) {
++        let name = format!("{}/approvals.jsonl", run.meta.spec);
++        members.retain(|(p, _)| *p != name);
++        if let Ok(bytes) = std::fs::read(&log) {
++            members.push((name, bytes));
++        }
++    }
+     // The steering the agent actually saw.
+     let steering = paths.steering();
+     if steering.is_dir() {
+diff --git a/.keel/runs/2026-11-30-000/evidence/build.txt b/.keel/runs/2026-11-30-000/evidence/build.txt
+new file mode 100644
+index 0000000..01700b6
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/build.txt
+@@ -0,0 +1,2 @@
++$ cargo build --quiet
++
+diff --git a/.keel/runs/2026-11-30-000/evidence/diff-stat.txt b/.keel/runs/2026-11-30-000/evidence/diff-stat.txt
+new file mode 100644
+index 0000000..c8f3b28
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/diff-stat.txt
+@@ -0,0 +1,20 @@
++     5      0  .keel/chain.jsonl
++     1      1  .keel/lesson-usage.json
++     2      0  .keel/runs/2026-11-30-000/evidence/build.txt
++     2      0  .keel/runs/2026-11-30-000/evidence/lint.txt
++    82      0  .keel/runs/2026-11-30-000/evidence/oracles.json
++   155      0  .keel/runs/2026-11-30-000/evidence/test.txt
++     9      0  .keel/runs/2026-11-30-000/run.json
++    18      0  .keel/runs/2026-11-30-000/trajectory.jsonl
++     2      0  .keel/specs/runtime-held-approvals/approvals.jsonl
++    95      0  .keel/specs/runtime-held-approvals/gates/G1.json
++   125      0  .keel/specs/runtime-held-approvals/plan.md
++     1      1  .keel/specs/runtime-held-approvals/spec.md
++    34      0  .keel/specs/runtime-held-approvals/tasks.md
++    61      0  docs/decisions/0003-runtime-held-approvals.md
++    46      5  src/approval.rs
++     1      1  src/cmd/approve.rs
++     9      0  src/evidence/mod.rs
++   200      0  tests/runtime_approvals.rs
++
++18 file(s), +848 -8 (856 lines of churn) against 6977c5345d9c150fdd8509e93b150d7405f1c6a2
+diff --git a/.keel/runs/2026-11-30-000/evidence/diff.patch b/.keel/runs/2026-11-30-000/evidence/diff.patch
+new file mode 100644
+index 0000000..82c00ac
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/diff.patch
+@@ -0,0 +1,1038 @@
++diff --git a/.keel/chain.jsonl b/.keel/chain.jsonl
++index ce932a9..c14b585 100644
++--- a/.keel/chain.jsonl
+++++ b/.keel/chain.jsonl
++@@ -147,3 +147,8 @@
++ {"schema":"keel.chain/1","seq":147,"ts":"2026-11-02T13:15:09.898062+02:00","kind":"gate","writer":"in-process","data":{"gate":"G3","run":"2026-11-02-004","sha256":"5c4514d18878f98ce5e042b5f3fbdba0b1aeede417e65879273ccbe854db7a00","spec":"rustls-advisories","verdict":"fail"},"prev_hash":"8f7dd035b046aac27158c344f925ad7d202801fbd96c2af793826c6cf9317b27","hash":"6152a84458b59eb0d84fa333ee3c0f8fbca915378db45d9f2db69e283085db88"}
++ {"schema":"keel.chain/1","seq":148,"ts":"2026-11-02T13:15:09.906288+02:00","kind":"run_end","writer":"in-process","data":{"run":"2026-11-02-003","trajectory_sha256":"120acf1574162cba663f3339d320817a9070fb809d021f59f3774a969468b1d2","verdict":"fail"},"prev_hash":"6152a84458b59eb0d84fa333ee3c0f8fbca915378db45d9f2db69e283085db88","hash":"2cf12850695864ef3ab02fcf1aabc19f88163b9f8b157710fa0d165efed8ac30"}
++ {"schema":"keel.chain/1","seq":149,"ts":"2026-11-21T18:53:35.063154+02:00","kind":"gate","writer":"in-process","data":{"gate":"G0","run":"2026-11-21-000","sha256":"08aa1ecd5ccc23413f0af92f322a9932a299540a4e54a119419306ec43fb158b","spec":"runtime-held-approvals","verdict":"pass"},"prev_hash":"2cf12850695864ef3ab02fcf1aabc19f88163b9f8b157710fa0d165efed8ac30","hash":"0d37a153e32375adf912633ab3fbe88e9d9dc5d5934def4b228070858fd7c0b5"}
+++{"schema":"keel.chain/1","seq":150,"ts":"2026-11-30T06:09:08.818672+02:00","kind":"approval","writer":"in-process","data":{"artefact_hash":"3fc486e11729eea3d97c1a9fc62e4fed60f45970cc3deaeb6ce78d91ebc16b97","by":"Dane Balia","decision":"approved","spec":"runtime-held-approvals","stage":"spec"},"prev_hash":"0d37a153e32375adf912633ab3fbe88e9d9dc5d5934def4b228070858fd7c0b5","hash":"9ce8697f97bbabc8c617d2fe15f74329f796add6c8afa300e0b4cbd87ce5ea6f"}
+++{"schema":"keel.chain/1","seq":151,"ts":"2026-11-30T06:24:03.744842+02:00","kind":"gate","writer":"in-process","data":{"gate":"G1","run":"2026-11-30-000","sha256":"3ec13338efb41aa464260bb90e16b5b8566f95045409e7bdbee7dad267f08b21","spec":"runtime-held-approvals","verdict":"fail"},"prev_hash":"9ce8697f97bbabc8c617d2fe15f74329f796add6c8afa300e0b4cbd87ce5ea6f","hash":"06a1c09b313d022e56a818084a67b6244fd755baca4fac0a0f03cdf54ed93072"}
+++{"schema":"keel.chain/1","seq":152,"ts":"2026-11-30T06:24:08.368987+02:00","kind":"gate","writer":"in-process","data":{"gate":"G1","run":"2026-11-30-000","sha256":"0d6666a497707c3b052a1e808f7f0d8f976f4a1ac8ce2d9e03b3773142f8cb56","spec":"runtime-held-approvals","verdict":"pass"},"prev_hash":"06a1c09b313d022e56a818084a67b6244fd755baca4fac0a0f03cdf54ed93072","hash":"71c07f8921b5ab11ce43505253ed10083a7fb97ecbc66f63f7ebc9f91a6caafe"}
+++{"schema":"keel.chain/1","seq":153,"ts":"2026-11-30T06:28:56.389842+02:00","kind":"approval","writer":"in-process","data":{"artefact_hash":"9624136f5ad93d31dff17b46361a14ac14552062916a73804ed3f895d43c623b","by":"Dane Balia","decision":"approved","spec":"runtime-held-approvals","stage":"plan"},"prev_hash":"71c07f8921b5ab11ce43505253ed10083a7fb97ecbc66f63f7ebc9f91a6caafe","hash":"2fc73d7d14b2b85b5dbed995c80a55e70a8340ffcc152b416e805fe8219a67ea"}
+++{"schema":"keel.chain/1","seq":154,"ts":"2026-11-30T06:34:31.585406+02:00","kind":"run_start","writer":"in-process","data":{"run":"2026-11-30-000","spec":"runtime-held-approvals","task":null},"prev_hash":"2fc73d7d14b2b85b5dbed995c80a55e70a8340ffcc152b416e805fe8219a67ea","hash":"e7ce12c52c743b27691c66078bda7acf6d37614d95230e69c65cedd62f33c3c0"}
++diff --git a/.keel/lesson-usage.json b/.keel/lesson-usage.json
++index cb2d594..a33a23b 100644
++--- a/.keel/lesson-usage.json
+++++ b/.keel/lesson-usage.json
++@@ -1,6 +1,6 @@
++ {
++   "injected": {
++-    "L-0001": "2026-11-04",
+++    "L-0001": "2026-11-30",
++     "L-0002": "2026-08-22",
++     "L-0003": "2026-08-22"
++   },
++diff --git a/.keel/specs/runtime-held-approvals/spec.md b/.keel/specs/runtime-held-approvals/spec.md
++index 700985b..201a8ac 100644
++--- a/.keel/specs/runtime-held-approvals/spec.md
+++++ b/.keel/specs/runtime-held-approvals/spec.md
++@@ -2,7 +2,7 @@
++ id: SPEC-0024
++ slug: runtime-held-approvals
++ schema: keel.spec/1
++-status: draft
+++status: approved
++ scope:
++ - src/approval.rs
++ - src/cmd/approve.rs
++diff --git a/src/approval.rs b/src/approval.rs
++index 24b17bd..b30075b 100644
++--- a/src/approval.rs
+++++ b/src/approval.rs
++@@ -49,8 +49,37 @@ pub struct Approval {
++ 
++ pub const APPROVAL_SCHEMA: &str = "keel.approval/1";
++ 
++-fn log_path(paths: &Paths, slug: &str) -> PathBuf {
++-    Spec::dir(paths, slug).join("approvals.jsonl")
+++/// Names a directory the runtime holds approval logs in, one `<slug>.jsonl`
+++/// each (ADR 0003). The agent shares the working tree, so a log there is one
+++/// it can write; the runtime makes this directory writable only by a user
+++/// the agent isn't. keel reads and writes nothing else while it is set.
+++#[cfg_attr(test, allow(dead_code))]
+++pub const RUNTIME_APPROVALS_ENV: &str = "KEEL_RUNTIME_APPROVALS";
+++/// Who is deciding, as the runtime knows them. Honoured only alongside
+++/// `RUNTIME_APPROVALS_ENV`: inside a sandbox git's `user.name` is whatever
+++/// the runtime forwarded, which is exactly what the agent can claim too.
+++pub const APPROVER_ENV: &str = "KEEL_APPROVER";
+++
+++/// Unset for in-crate unit tests, for the reason `chain::sink_path` gives:
+++/// a moor sandbox always sets it, and fixtures must not write there.
+++#[cfg(not(test))]
+++fn runtime_dir() -> Option<PathBuf> {
+++    std::env::var_os(RUNTIME_APPROVALS_ENV).filter(|v| !v.is_empty()).map(PathBuf::from)
+++}
+++
+++#[cfg(test)]
+++fn runtime_dir() -> Option<PathBuf> {
+++    None
+++}
+++
+++/// The runtime's log for a spec, when a runtime holds them.
+++pub fn runtime_log(slug: &str) -> Option<PathBuf> {
+++    runtime_dir().map(|d| d.join(format!("{slug}.jsonl")))
+++}
+++
+++/// The one log a spec's decisions are read from and appended to.
+++pub fn log_path(paths: &Paths, slug: &str) -> PathBuf {
+++    runtime_log(slug).unwrap_or_else(|| Spec::dir(paths, slug).join("approvals.jsonl"))
++ }
++ 
++ /// The artefact a stage signs off on.
++@@ -181,15 +210,21 @@ fn record_with(
++         (approval.brief_hash, approval.brief_at, approval.reviewable_lines) = (Some(hash), at, lines);
++     }
++     let path = log_path(paths, slug);
++-    std::fs::create_dir_all(path.parent().unwrap())?;
+++    // A runtime's directory is the runtime's to make. Creating it here would
+++    // turn "the runtime never set this up" into a log anyone can write.
+++    if runtime_dir().is_none() {
+++        std::fs::create_dir_all(path.parent().unwrap())?;
+++    }
++     let line = serde_json::to_string(&approval)?;
++     // Append-only: a decision log you can rewrite is not a decision log.
++     use std::io::Write;
++     let mut f = std::fs::OpenOptions::new().create(true).append(true).open(&path)
++         .with_context(|| format!("appending to {}", path.display()))?;
++-    writeln!(f, "{line}")?;
+++    writeln!(f, "{line}").with_context(|| format!("appending to {}", path.display()))?;
++     let judged = approval.stage.starts_with("judge:");
++-    crate::chain::record(&path, if judged { "judgement" } else { "approval" }, serde_json::json!({
+++    // Located by the spec directory, not the log: `chain::record` finds the
+++    // repository above the path it is given, and a runtime's log has none.
+++    crate::chain::record(&Spec::dir(paths, slug), if judged { "judgement" } else { "approval" }, serde_json::json!({
++         "spec": slug,
++         "stage": approval.stage,
++         "decision": approval.decision,
++@@ -326,7 +361,13 @@ pub fn standing_json(s: &Standing) -> serde_json::Value {
++ }
++ 
++ /// Whoever git thinks is working here; the record needs a name against it.
+++/// Under a runtime, the runtime's name for them comes first.
++ fn current_user(paths: &Paths) -> String {
+++    if runtime_dir().is_some()
+++        && let Some(name) = std::env::var(APPROVER_ENV).ok().filter(|n| !n.trim().is_empty())
+++    {
+++        return name;
+++    }
++     let out = std::process::Command::new("git")
++         .args(["config", "user.name"])
++         .current_dir(&paths.repo)
++diff --git a/src/cmd/approve.rs b/src/cmd/approve.rs
++index 47ea65f..b4776be 100644
++--- a/src/cmd/approve.rs
+++++ b/src/cmd/approve.rs
++@@ -116,7 +116,7 @@ pub fn run(
++         recorded.by,
++         crate::hashing::short(&recorded.artefact_hash)
++     );
++-    println!("  recorded in {}", paths.rel(&crate::spec::Spec::dir(&paths, &slug).join("approvals.jsonl")).display());
+++    println!("  recorded in {}", paths.rel(&approval::log_path(&paths, &slug)).display());
++     Ok(0)
++ }
++ 
++diff --git a/src/evidence/mod.rs b/src/evidence/mod.rs
++index abd2d7a..790da4c 100644
++--- a/src/evidence/mod.rs
+++++ b/src/evidence/mod.rs
++@@ -35,6 +35,15 @@ pub fn export(paths: &Paths, run: &Run, out_dir: Option<&Path>, chain: Option<&P
++     if spec_dir.is_dir() {
++         collect_dir(&spec_dir, spec_dir.parent().unwrap_or(&spec_dir), &mut members)?;
++     }
+++    // Under a runtime the decisions that counted are the runtime's log, not
+++    // whatever the workspace holds under the same name.
+++    if let Some(log) = crate::approval::runtime_log(&run.meta.spec) {
+++        let name = format!("{}/approvals.jsonl", run.meta.spec);
+++        members.retain(|(p, _)| *p != name);
+++        if let Ok(bytes) = std::fs::read(&log) {
+++            members.push((name, bytes));
+++        }
+++    }
++     // The steering the agent actually saw.
++     let steering = paths.steering();
++     if steering.is_dir() {
++diff --git a/.keel/runs/2026-11-30-000/evidence/build.txt b/.keel/runs/2026-11-30-000/evidence/build.txt
++new file mode 100644
++index 0000000..01700b6
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/evidence/build.txt
++@@ -0,0 +1,2 @@
+++$ cargo build --quiet
+++
++diff --git a/.keel/runs/2026-11-30-000/evidence/diff-stat.txt b/.keel/runs/2026-11-30-000/evidence/diff-stat.txt
++new file mode 100644
++index 0000000..c8f3b28
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/evidence/diff-stat.txt
++@@ -0,0 +1,20 @@
+++     5      0  .keel/chain.jsonl
+++     1      1  .keel/lesson-usage.json
+++     2      0  .keel/runs/2026-11-30-000/evidence/build.txt
+++     2      0  .keel/runs/2026-11-30-000/evidence/lint.txt
+++    82      0  .keel/runs/2026-11-30-000/evidence/oracles.json
+++   155      0  .keel/runs/2026-11-30-000/evidence/test.txt
+++     9      0  .keel/runs/2026-11-30-000/run.json
+++    18      0  .keel/runs/2026-11-30-000/trajectory.jsonl
+++     2      0  .keel/specs/runtime-held-approvals/approvals.jsonl
+++    95      0  .keel/specs/runtime-held-approvals/gates/G1.json
+++   125      0  .keel/specs/runtime-held-approvals/plan.md
+++     1      1  .keel/specs/runtime-held-approvals/spec.md
+++    34      0  .keel/specs/runtime-held-approvals/tasks.md
+++    61      0  docs/decisions/0003-runtime-held-approvals.md
+++    46      5  src/approval.rs
+++     1      1  src/cmd/approve.rs
+++     9      0  src/evidence/mod.rs
+++   200      0  tests/runtime_approvals.rs
+++
+++18 file(s), +848 -8 (856 lines of churn) against 6977c5345d9c150fdd8509e93b150d7405f1c6a2
++diff --git a/.keel/runs/2026-11-30-000/evidence/lint.txt b/.keel/runs/2026-11-30-000/evidence/lint.txt
++new file mode 100644
++index 0000000..f68c665
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/evidence/lint.txt
++@@ -0,0 +1,2 @@
+++$ cargo clippy --all-targets --quiet
+++
++diff --git a/.keel/runs/2026-11-30-000/evidence/oracles.json b/.keel/runs/2026-11-30-000/evidence/oracles.json
++new file mode 100644
++index 0000000..577c409
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/evidence/oracles.json
++@@ -0,0 +1,82 @@
+++{
+++  "runs": [
+++    {
+++      "criterion": "AC-1",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest history_is_read_from_the_runtime_directory ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.23s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-2",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest a_workspace_approval_does_not_count_under_a_runtime ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.95s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-3",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest recording_appends_to_the_runtime_log_only ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-4",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest an_unwritable_runtime_log_records_nothing ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.95s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-5",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest by_comes_from_keel_approver ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.23s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-6",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest a_bundle_carries_the_runtime_log ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.27s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-7",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --quiet` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "…\n...................................................................... 87/296\n....................................................................................... 174/296\n....................................................................................... 261/296\n...................................\ntest result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.71s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.27s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.53s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.52s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.26s\n\n\nrunning 10 tests\n..........\ntest result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.24s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s\n\n\nrunning 4 tests\n....\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s\n\n\nrunning 14 tests\n..............\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.29s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.42s\n\n\nrunning 15 tests\n...............\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.14s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.00s\n\n\nrunning 24 tests\n........................\ntest result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.21s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s\n\n\nrunning 2 tests\n..\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s\n\n\nrunning 34 tests\n..................................\ntest result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.71s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s"
+++    },
+++    {
+++      "criterion": "AC-8",
+++      "kind": "cmd",
+++      "oracle": "`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "\nrunning 1 test\ntest approve_prints_the_runtime_path ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.97s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.29s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
+++    },
+++    {
+++      "criterion": "AC-9",
+++      "kind": "cmd",
+++      "oracle": "`ls docs/decisions/0003-*.md` exits 0",
+++      "outcome": "pass",
+++      "exit_code": 0,
+++      "output": "docs/decisions/0003-runtime-held-approvals.md"
+++    }
+++  ],
+++  "criteria": 9,
+++  "executed": 9,
+++  "passed": 9,
+++  "failed": 0,
+++  "blocked": 0,
+++  "human": 0
+++}
++\ No newline at end of file
++diff --git a/.keel/runs/2026-11-30-000/evidence/test.txt b/.keel/runs/2026-11-30-000/evidence/test.txt
++new file mode 100644
++index 0000000..4996fc3
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/evidence/test.txt
++@@ -0,0 +1,155 @@
+++$ cargo test --quiet
+++
+++
+++running 296 tests
+++....................................................................................... 87/296
+++....................................................................................... 174/296
+++....................................................................................... 261/296
+++...................................
+++test result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s
+++
+++
+++running 8 tests
+++........
+++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.72s
+++
+++
+++running 9 tests
+++.........
+++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.52s
+++
+++
+++running 7 tests
+++.......
+++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+++
+++
+++running 9 tests
+++.........
+++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.71s
+++
+++
+++running 5 tests
+++.....
+++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+++
+++
+++running 8 tests
+++........
+++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s
+++
+++
+++running 13 tests
+++.............
+++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.01s
+++
+++
+++running 6 tests
+++......
+++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.48s
+++
+++
+++running 8 tests
+++........
+++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.43s
+++
+++
+++running 6 tests
+++......
+++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
+++
+++
+++running 7 tests
+++.......
+++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
+++
+++
+++running 9 tests
+++.........
+++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.15s
+++
+++
+++running 10 tests
+++..........
+++test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+++
+++
+++running 8 tests
+++........
+++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.55s
+++
+++
+++running 4 tests
+++....
+++test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.20s
+++
+++
+++running 25 tests
+++.........................
+++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.27s
+++
+++
+++running 14 tests
+++..............
+++test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.00s
+++
+++
+++running 13 tests
+++.............
+++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.17s
+++
+++
+++running 15 tests
+++...............
+++test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.16s
+++
+++
+++running 25 tests
+++.........................
+++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.91s
+++
+++
+++running 24 tests
+++........................
+++test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.23s
+++
+++
+++running 6 tests
+++......
+++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+++
+++
+++running 8 tests
+++........
+++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s
+++
+++
+++running 7 tests
+++.......
+++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+++
+++
+++running 2 tests
+++..
+++test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+++
+++
+++running 34 tests
+++..................................
+++test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.70s
+++
+++
+++running 0 tests
+++
+++test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+++
+++
+++running 7 tests
+++.......
+++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+++
+++
+++running 5 tests
+++.....
+++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+++
++diff --git a/.keel/runs/2026-11-30-000/run.json b/.keel/runs/2026-11-30-000/run.json
++new file mode 100644
++index 0000000..436605d
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/run.json
++@@ -0,0 +1,9 @@
+++{
+++  "schema": "keel.run/1",
+++  "id": "2026-11-30-000",
+++  "spec": "runtime-held-approvals",
+++  "keel_version": "0.10.0",
+++  "store_hash": "0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2",
+++  "started_at": "2026-11-30T06:34:31.584521+02:00",
+++  "base_commit": "6977c5345d9c150fdd8509e93b150d7405f1c6a2"
+++}
++diff --git a/.keel/runs/2026-11-30-000/trajectory.jsonl b/.keel/runs/2026-11-30-000/trajectory.jsonl
++new file mode 100644
++index 0000000..5abf846
++--- /dev/null
+++++ b/.keel/runs/2026-11-30-000/trajectory.jsonl
++@@ -0,0 +1,18 @@
+++{"t":"2026-11-30T06:34:31.584912+02:00","seq":1,"kind":"run_start","spec":"runtime-held-approvals","keel_version":"0.10.0","store_hash":"0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2"}
+++{"t":"2026-11-30T06:34:31.585498+02:00","seq":2,"kind":"inject","source":".keel/store/steering/conventions.md","tokens":424,"bytes":1693}
+++{"t":"2026-11-30T06:34:31.585520+02:00","seq":3,"kind":"inject","source":".keel/store/steering/tech.md","tokens":83,"bytes":329}
+++{"t":"2026-11-30T06:34:31.585552+02:00","seq":4,"kind":"inject","source":".keel/store/steering/structure.md","tokens":6268,"bytes":25071}
+++{"t":"2026-11-30T06:34:31.585929+02:00","seq":5,"kind":"inject","source":".keel/store/lessons/L-0001.md","tokens":96,"bytes":382}
+++{"t":"2026-11-30T06:34:31.586211+02:00","seq":6,"kind":"inject","source":".keel/specs/runtime-held-approvals/spec.md","tokens":1233,"bytes":4930}
+++{"t":"2026-11-30T06:34:31.912606+02:00","seq":7,"kind":"command","cmd":"cargo build --quiet","exit_code":0,"evidence":"evidence/build.txt"}
+++{"t":"2026-11-30T06:35:16.363745+02:00","seq":8,"kind":"command","cmd":"cargo test --quiet","exit_code":0,"evidence":"evidence/test.txt"}
+++{"t":"2026-11-30T06:35:19.880882+02:00","seq":9,"kind":"command","cmd":"cargo clippy --all-targets --quiet","exit_code":0,"evidence":"evidence/lint.txt"}
+++{"t":"2026-11-30T06:36:15.273878+02:00","seq":10,"kind":"oracle","criterion":"AC-1","oracle":"`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273916+02:00","seq":11,"kind":"oracle","criterion":"AC-2","oracle":"`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273921+02:00","seq":12,"kind":"oracle","criterion":"AC-3","oracle":"`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273925+02:00","seq":13,"kind":"oracle","criterion":"AC-4","oracle":"`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273928+02:00","seq":14,"kind":"oracle","criterion":"AC-5","oracle":"`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273931+02:00","seq":15,"kind":"oracle","criterion":"AC-6","oracle":"`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273935+02:00","seq":16,"kind":"oracle","criterion":"AC-7","oracle":"`cargo test --quiet` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273938+02:00","seq":17,"kind":"oracle","criterion":"AC-8","oracle":"`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0","verdict":"pass","exit_code":0}
+++{"t":"2026-11-30T06:36:15.273941+02:00","seq":18,"kind":"oracle","criterion":"AC-9","oracle":"`ls docs/decisions/0003-*.md` exits 0","verdict":"pass","exit_code":0}
++diff --git a/.keel/specs/runtime-held-approvals/approvals.jsonl b/.keel/specs/runtime-held-approvals/approvals.jsonl
++new file mode 100644
++index 0000000..c251c47
++--- /dev/null
+++++ b/.keel/specs/runtime-held-approvals/approvals.jsonl
++@@ -0,0 +1,2 @@
+++{"schema":"keel.approval/1","stage":"spec","decision":"approved","artefact_hash":"3fc486e11729eea3d97c1a9fc62e4fed60f45970cc3deaeb6ce78d91ebc16b97","gate_verdict":"pass","by":"Dane Balia","at":"2026-11-30T06:09:08.816233+02:00"}
+++{"schema":"keel.approval/1","stage":"plan","decision":"approved","artefact_hash":"9624136f5ad93d31dff17b46361a14ac14552062916a73804ed3f895d43c623b","gate_verdict":"pass","by":"Dane Balia","at":"2026-11-30T06:28:56.387155+02:00"}
++diff --git a/.keel/specs/runtime-held-approvals/gates/G1.json b/.keel/specs/runtime-held-approvals/gates/G1.json
++new file mode 100644
++index 0000000..33f6adc
++--- /dev/null
+++++ b/.keel/specs/runtime-held-approvals/gates/G1.json
++@@ -0,0 +1,95 @@
+++{
+++  "schema": "keel.gate/1",
+++  "gate": "G1",
+++  "run": "2026-11-30-000",
+++  "spec": "runtime-held-approvals",
+++  "verdict": "pass",
+++  "generated_at": "2026-11-30T06:24:08.368516+02:00",
+++  "checks": [
+++    {
+++      "id": "schema",
+++      "verdict": "pass",
+++      "detail": "PLAN-0024 + TASKS-0024"
+++    },
+++    {
+++      "id": "g0-passed",
+++      "verdict": "pass",
+++      "detail": "G0 passed in run 2026-11-21-000"
+++    },
+++    {
+++      "id": "spec-approved",
+++      "verdict": "pass",
+++      "detail": "approved by Dane Balia"
+++    },
+++    {
+++      "id": "tasks-present",
+++      "verdict": "pass",
+++      "detail": "4/15 tasks"
+++    },
+++    {
+++      "id": "task-ids-unique",
+++      "verdict": "pass",
+++      "detail": "no duplicate task ids"
+++    },
+++    {
+++      "id": "task-fields",
+++      "verdict": "pass",
+++      "detail": "all task fields recognised"
+++    },
+++    {
+++      "id": "task-criterion-traceability",
+++      "verdict": "pass",
+++      "detail": "4 tasks all traced"
+++    },
+++    {
+++      "id": "criteria-covered",
+++      "verdict": "pass",
+++      "detail": "9/9 criteria have a task"
+++    },
+++    {
+++      "id": "task-budgets",
+++      "verdict": "pass",
+++      "detail": "all 4 tasks budgeted, total 290 lines"
+++    },
+++    {
+++      "id": "total-budget",
+++      "verdict": "pass",
+++      "detail": "290/300 lines"
+++    },
+++    {
+++      "id": "task-exit-conditions",
+++      "verdict": "pass",
+++      "detail": "every task states when it is done"
+++    },
+++    {
+++      "id": "task-dependencies",
+++      "verdict": "pass",
+++      "detail": "3 wave(s), widths 1/2/1"
+++    },
+++    {
+++      "id": "wave-isolation",
+++      "verdict": "pass",
+++      "detail": "3 wave(s), no file claimed twice within one"
+++    },
+++    {
+++      "id": "task-files-in-scope",
+++      "verdict": "pass",
+++      "detail": "all task files inside the declared scope"
+++    },
+++    {
+++      "id": "rollback-stated",
+++      "verdict": "pass",
+++      "detail": "git revert"
+++    },
+++    {
+++      "id": "blast-radius-declared",
+++      "verdict": "pass",
+++      "detail": "15 file(s) at depth 2, 4568 lines"
+++    },
+++    {
+++      "id": "blast-radius-current",
+++      "verdict": "pass",
+++      "detail": "15 files, 4568 lines — matches a fresh computation — no indexed file matches src/runtime/mod.rs, tests/runtime_approvals.rs, docs/decisions/0003-*.md (new files, or a typo)"
+++    }
+++  ]
+++}
++diff --git a/.keel/specs/runtime-held-approvals/plan.md b/.keel/specs/runtime-held-approvals/plan.md
++new file mode 100644
++index 0000000..f8a3911
++--- /dev/null
+++++ b/.keel/specs/runtime-held-approvals/plan.md
++@@ -0,0 +1,125 @@
+++---
+++id: PLAN-0024
+++slug: runtime-held-approvals
+++schema: keel.plan/1
+++blast:
+++  depth: 2
+++  declared:
+++  - src/approval.rs
+++  - src/cmd/approve.rs
+++  - src/evidence/mod.rs
+++  - src/runtime/mod.rs
+++  - tests/runtime_approvals.rs
+++  - docs/decisions/0003-*.md
+++  computed:
+++  - src/approval.rs
+++  - src/evidence/mod.rs
+++  - src/cmd/approve.rs
+++  - src/report/mod.rs
+++  - src/main.rs
+++  - src/pipeline.rs
+++  - src/gate/g1.rs
+++  - src/cmd/mod.rs
+++  - src/gate/g3.rs
+++  - src/cmd/next.rs
+++  - src/cmd/doctor.rs
+++  - src/gate/mod.rs
+++  - src/serve/mod.rs
+++  - src/report/insights.rs
+++  - src/cmd/report.rs
+++  computed_lines: 4568
+++rollback: git revert
+++verified_at: 2026-11-30
+++---
+++
+++# Design — runtime-held-approvals
+++
+++## Approach
+++
+++The seam is `log_path` in `src/approval.rs`. Every reader of a decision
+++(`history`, and through it `latest`, `standing`, G1, G3, `next`, `report`,
+++`metrics`) and the one writer (`record_with`) already go through it, so one
+++switch there moves the whole log. `log_path` becomes public and returns
+++`$KEEL_RUNTIME_APPROVALS/<slug>.jsonl` when that variable names a
+++directory, and `.keel/specs/<slug>/approvals.jsonl` otherwise. The constant
+++`RUNTIME_APPROVALS_ENV` sits beside `APPROVAL_SCHEMA`, with the same
+++`cfg(test)` guard `chain::sink_path` uses, so in-crate unit tests run inside
+++a moor sandbox never inherit the sandbox's directory.
+++
+++`record_with` changes in three ways under a runtime:
+++
+++- It does not `create_dir_all`. The directory is the runtime's to make; if
+++  it is missing or unwritable the append fails, the error names the path,
+++  and the function returns before the chain entry is written (AC-4). The
+++  order is already write-then-chain, which this relies on.
+++- `chain::record` gets `Spec::dir(paths, slug)` as its `near` path instead
+++  of the log path. Today they share ancestors, so nothing changes without a
+++  runtime. With the log in `/run/moor/approvals`, `chain::record` would find
+++  no `.keel/` above it and silently record nothing, which is the bug this
+++  avoids.
+++- `by` comes from `KEEL_APPROVER` when it is set and the runtime directory
+++  is set (AC-5). `current_user` is unchanged otherwise.
+++
+++`src/cmd/approve.rs` prints `paths.rel(&approval::log_path(..))` instead of
+++rebuilding the workspace path (AC-8). `rel` leaves an absolute path outside
+++the repo as it is.
+++
+++`src/evidence/mod.rs` collects the spec directory as now, then, under a
+++runtime, drops any `<slug>/approvals.jsonl` member and adds the runtime
+++log's bytes under that name when the file exists (AC-6). The verifier in
+++`src/evidence/verify.rs` already reads that member name, so it needs no
+++change.
+++
+++`src/runtime/mod.rs` is in the declared scope but needs no change: the
+++attestation and the approval log are separate contracts, and the variable
+++lives with the code that reads it.
+++
+++All new tests go in `tests/runtime_approvals.rs`, which spawns the real
+++binary through `tests/support.rs` with the two variables set explicitly. The
+++unwritable case uses a directory with mode 0555, and skips with a message
+++when the tests run as root, where mode bits don't stop a write.
+++
+++Risk: keel developed inside a moor sandbox. Once moor sets
+++`KEEL_RUNTIME_APPROVALS` for every sandbox (moor SPEC-0027), keel's other
+++integration tests, spawned from that sandbox, would inherit it and try to
+++write approvals into a directory the agent cannot write.
+++`tests/support.rs::sanitize_env` should strip both variables, as it already
+++strips `KEEL_CHAIN_SINK`. That file is outside this spec's scope, so it is
+++a two-line follow-up to land before moor 0.12.0 sets the variable, not part
+++of this change.
+++
+++Tasks: T-1 moves the log and the others build on it. T-2 and T-3 share
+++`tests/runtime_approvals.rs`, so T-3 follows T-2; T-4 runs beside T-2.
+++
+++## Blast radius
+++
+++<!-- generated by `keel plan`; edits here are overwritten -->
+++
+++Computed from the import graph at depth 2: **15 files, 4568 lines**.
+++
+++| depth | file | lines |
+++| --- | --- | --- |
+++| scope | `src/approval.rs` | 340 |
+++| scope | `src/evidence/mod.rs` | 285 |
+++| scope | `src/cmd/approve.rs` | 203 |
+++| +1 | `src/report/mod.rs` | 156 |
+++| +1 | `src/main.rs` | 563 |
+++| +1 | `src/pipeline.rs` | 284 |
+++| +1 | `src/gate/g1.rs` | 526 |
+++| +1 | `src/cmd/mod.rs` | 23 |
+++| +1 | `src/gate/g3.rs` | 127 |
+++| +1 | `src/cmd/next.rs` | 475 |
+++| +1 | `src/cmd/doctor.rs` | 296 |
+++| +2 | `src/gate/mod.rs` | 375 |
+++| +2 | `src/serve/mod.rs` | 447 |
+++| +2 | `src/report/insights.rs` | 266 |
+++| +2 | `src/cmd/report.rs` | 202 |
+++
+++_Scope globs matching no indexed file (new files, or a typo): src/runtime/mod.rs, tests/runtime_approvals.rs, docs/decisions/0003-*.md_
+++
+++
+++## Rollback
+++
+++`git revert` of the merge. The change is inert unless `KEEL_RUNTIME_APPROVALS`
+++is set, and no released runtime sets it yet, so reverting loses no decisions:
+++any written under a runtime stay in the runtime's own directory.
++diff --git a/.keel/specs/runtime-held-approvals/tasks.md b/.keel/specs/runtime-held-approvals/tasks.md
++new file mode 100644
++index 0000000..f0a5032
++--- /dev/null
+++++ b/.keel/specs/runtime-held-approvals/tasks.md
++@@ -0,0 +1,34 @@
+++---
+++id: TASKS-0024
+++slug: runtime-held-approvals
+++schema: keel.tasks/1
+++---
+++
+++# Tasks
+++
+++### T-1 the approval log moves to the runtime's directory
+++- criteria: AC-1, AC-2, AC-3, AC-7, AC-8
+++- files: src/approval.rs, src/cmd/approve.rs, tests/runtime_approvals.rs
+++- budget: 120
+++- exit: `cargo test --test runtime_approvals history_is_read_from_the_runtime_directory a_workspace_approval_does_not_count_under_a_runtime recording_appends_to_the_runtime_log_only approve_prints_the_runtime_path` exits 0, and `cargo test --quiet` exits 0
+++
+++### T-2 an unwritable runtime log fails closed, and the runtime names the approver
+++- criteria: AC-4, AC-5
+++- files: src/approval.rs, tests/runtime_approvals.rs
+++- depends_on: T-1
+++- budget: 70
+++- exit: `cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing by_comes_from_keel_approver` exits 0
+++
+++### T-3 a bundle carries the runtime log
+++- criteria: AC-6
+++- files: src/evidence/mod.rs, tests/runtime_approvals.rs
+++- depends_on: T-2
+++- budget: 60
+++- exit: `cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0
+++
+++### T-4 ADR 0003 records the decision
+++- criteria: AC-9
+++- files: docs/decisions/0003-runtime-held-approvals.md
+++- depends_on: T-1
+++- budget: 40
+++- exit: `ls docs/decisions/0003-*.md` exits 0
++diff --git a/docs/decisions/0003-runtime-held-approvals.md b/docs/decisions/0003-runtime-held-approvals.md
++new file mode 100644
++index 0000000..b52518b
++--- /dev/null
+++++ b/docs/decisions/0003-runtime-held-approvals.md
++@@ -0,0 +1,61 @@
+++# ADR-0003: Under a runtime, approvals live where the runtime puts them
+++
+++**Status:** Accepted
+++**Date:** 2026-11-30
+++
+++## Context
+++
+++An approval is only worth what it costs to forge. keel appends every
+++decision to `.keel/specs/<slug>/approvals.jsonl` in the working tree and
+++takes `by` from `git config user.name`. Under a runtime such as Moor, the
+++agent that builds the spec shares that working tree and has a shell, and the
+++runtime forwards the operator's git identity into the sandbox. So the agent
+++can run `keel approve <slug> --stage plan` and write an entry that names the
+++operator and passes every gate. The record says a human decided when none
+++did.
+++
+++keel cannot stop this by itself. A process with keel's user and keel's
+++directory can do anything keel can, so no check keel makes on its own log
+++would hold. ADR-0001 met the same problem for the evidence chain: the chain
+++is trustworthy because of who can write it, not because it is hashed, so the
+++runtime's host process holds the pen.
+++
+++## Decision
+++
+++1. **The runtime names the location.** When `KEEL_RUNTIME_APPROVALS` names a
+++   directory, keel reads a spec's decisions only from `<dir>/<slug>.jsonl` and
+++   appends only there. The workspace log is ignored, whatever it holds: under
+++   a runtime it is exactly what the agent could have written.
+++
+++2. **Write permission is the runtime's to enforce, not keel's.** keel does not
+++   create the directory or check who owns it. The runtime makes it writable
+++   only by a user the agent is not (Moor: a root-owned tmpfs at
+++   `/run/moor/approvals`, recorded by `docker exec -u root`). If keel can't
+++   append, it fails, names the path, and writes no chain entry: a decision
+++   that didn't land must not look as if it did.
+++
+++3. **The runtime names the approver.** With the directory set,
+++   `KEEL_APPROVER` is the decision's `by`. Inside a sandbox, git's
+++   `user.name` is whatever was forwarded, which the agent can claim as well.
+++   Without the directory, `KEEL_APPROVER` is ignored.
+++
+++4. **The bundle ships the decisions that counted.** `keel export` writes the
+++   runtime log's bytes as `<slug>/approvals.jsonl`, so a verifier checks the
+++   log the gates read, not a workspace file under the same name.
+++
+++5. **Nothing changes without a runtime.** With the variable unset, keel reads
+++   and writes the workspace log exactly as before.
+++
+++## Consequences
+++
+++- A runtime that sets the variable takes on the job of keeping the log:
+++  persisting it across restarts and restoring it, as Moor does from a host
+++  copy. A runtime that sets it and forgets to make the directory gets
+++  approvals that always fail, never ones that silently succeed.
+++- Decisions recorded in the workspace before a runtime set the variable stop
+++  counting. Whether to carry them over is the runtime's decision, since only
+++  it can tell an operator's decision from an agent's.
+++- keel's in-crate unit tests never see the variable, as they never see
+++  `KEEL_CHAIN_SINK`. Its integration tests spawn keel with the parent's
+++  environment, so `tests/support.rs::sanitize_env` must strip both new
+++  variables before keel's own tests run inside a runtime that sets them.
++diff --git a/tests/runtime_approvals.rs b/tests/runtime_approvals.rs
++new file mode 100644
++index 0000000..3478986
++--- /dev/null
+++++ b/tests/runtime_approvals.rs
++@@ -0,0 +1,200 @@
+++//! Oracles for SPEC-0024 `runtime-held-approvals`.
+++
+++mod support;
+++
+++use serde_json::Value;
+++use std::path::{Path, PathBuf};
+++use std::process::{Command, Output};
+++use support::{BIN, Repo, noop_driver, sanitize_env, unique_dir};
+++
+++/// A directory standing in for the one a runtime holds, outside the repo as
+++/// moor's `/run/moor/approvals` is.
+++fn runtime_dir(name: &str) -> PathBuf {
+++    let dir = unique_dir(&format!("{name}-runtime"));
+++    let _ = std::fs::remove_dir_all(&dir);
+++    std::fs::create_dir_all(&dir).unwrap();
+++    dir
+++}
+++
+++/// keel in `r`, under the runtime at `dir`, optionally naming the approver.
+++fn under(r: &Repo, dir: &Path, approver: Option<&str>, args: &[&str]) -> Output {
+++    let mut cmd = Command::new(BIN);
+++    sanitize_env(&mut cmd);
+++    cmd.env_remove("KEEL_APPROVER").env("KEEL_RUNTIME_APPROVALS", dir);
+++    if let Some(name) = approver {
+++        cmd.env("KEEL_APPROVER", name);
+++    }
+++    cmd.args(args).current_dir(&r.dir).output().expect("running keel")
+++}
+++
+++fn text(out: &Output) -> String {
+++    format!("{}{}", String::from_utf8_lossy(&out.stdout), String::from_utf8_lossy(&out.stderr))
+++}
+++
+++/// A repo whose spec has passed G0 and has no decision yet.
+++fn gated(name: &str) -> Repo {
+++    let r = Repo::bare(name);
+++    r.write_spec();
+++    r.ok(&["gate", "g0", "demo"]);
+++    r
+++}
+++
+++fn spec_state(out: &Output) -> String {
+++    assert!(out.status.success(), "keel approvals failed:\n{}", text(out));
+++    let v: Value = serde_json::from_slice(&out.stdout).unwrap();
+++    v["standing"]["spec"]["state"].as_str().unwrap().to_string()
+++}
+++
+++fn lines(path: &Path) -> Vec<Value> {
+++    std::fs::read_to_string(path)
+++        .unwrap_or_default()
+++        .lines()
+++        .map(|l| serde_json::from_str(l).unwrap())
+++        .collect()
+++}
+++
+++const WORKSPACE_LOG: &str = ".keel/specs/demo/approvals.jsonl";
+++
+++/// AC-1 — under a runtime, history is read from `<dir>/<slug>.jsonl`, and a
+++/// missing file is no decisions.
+++#[test]
+++fn history_is_read_from_the_runtime_directory() {
+++    let r = gated("rt-read");
+++    let dir = runtime_dir("rt-read");
+++    assert_eq!(spec_state(&under(&r, &dir, None, &["approvals", "demo", "--json"])), "absent");
+++
+++    // An approval made without a runtime, moved to where the runtime keeps it.
+++    r.ok(&["approve", "demo", "--stage", "spec"]);
+++    std::fs::rename(r.dir.join(WORKSPACE_LOG), dir.join("demo.jsonl")).unwrap();
+++    assert_eq!(spec_state(&under(&r, &dir, None, &["approvals", "demo", "--json"])), "current");
+++}
+++
+++/// AC-2 — a decision in the workspace log does not count under a runtime.
+++#[test]
+++fn a_workspace_approval_does_not_count_under_a_runtime() {
+++    let r = gated("rt-workspace");
+++    let dir = runtime_dir("rt-workspace");
+++    r.ok(&["approve", "demo", "--stage", "spec"]);
+++    assert_eq!(spec_state(&r.keel(&["approvals", "demo", "--json"])), "current");
+++    assert_eq!(spec_state(&under(&r, &dir, None, &["approvals", "demo", "--json"])), "absent");
+++}
+++
+++/// AC-3 — recording appends to the runtime log, leaves the workspace log
+++/// alone, and still reaches the chain.
+++#[test]
+++fn recording_appends_to_the_runtime_log_only() {
+++    let r = gated("rt-write");
+++    let dir = runtime_dir("rt-write");
+++    let chain_before = r.read(".keel/chain.jsonl").lines().count();
+++
+++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "spec", "--reject", "--note", "no"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++
+++    let log = lines(&dir.join("demo.jsonl"));
+++    assert_eq!(log.len(), 2, "{log:?}");
+++    assert_eq!(log[0]["decision"], "rejected");
+++    assert_eq!(log[1]["decision"], "approved");
+++    assert!(!r.exists(WORKSPACE_LOG), "the workspace log was created");
+++
+++    // Both decisions are chained in the repository, not lost for want of a
+++    // `.keel/` above the runtime's directory.
+++    let chain = r.read(".keel/chain.jsonl");
+++    let approvals = chain.lines().skip(chain_before).filter(|l| l.contains("\"kind\":\"approval\"")).count();
+++    assert_eq!(approvals, 2, "{chain}");
+++}
+++
+++/// AC-4 — a runtime log that can't be appended to records nothing.
+++#[test]
+++fn an_unwritable_runtime_log_records_nothing() {
+++    use std::os::unix::fs::PermissionsExt;
+++    let r = gated("rt-closed");
+++    let dir = runtime_dir("rt-closed");
+++    std::fs::set_permissions(&dir, std::fs::Permissions::from_mode(0o555)).unwrap();
+++    if std::fs::write(dir.join("probe"), "").is_ok() {
+++        eprintln!("skipped: running as root, so mode bits don't stop a write");
+++        return;
+++    }
+++    let chain_before = r.read(".keel/chain.jsonl");
+++
+++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
+++    assert!(!out.status.success(), "approve succeeded:\n{}", text(&out));
+++    let log = dir.join("demo.jsonl");
+++    assert!(text(&out).contains(&log.display().to_string()), "{}", text(&out));
+++    assert!(!log.exists());
+++    assert!(!r.exists(WORKSPACE_LOG));
+++    assert_eq!(r.read(".keel/chain.jsonl"), chain_before, "a chain entry was written");
+++
+++    // A directory the runtime never made fails closed the same way.
+++    let missing = dir.join("never-made");
+++    let out = under(&r, &missing, None, &["approve", "demo", "--stage", "spec"]);
+++    assert!(!out.status.success(), "approve succeeded:\n{}", text(&out));
+++    assert!(!missing.exists());
+++    std::fs::set_permissions(&dir, std::fs::Permissions::from_mode(0o755)).unwrap();
+++}
+++
+++/// AC-5 — the runtime names the approver; without a runtime the name is ignored.
+++#[test]
+++fn by_comes_from_keel_approver() {
+++    let r = gated("rt-by");
+++    let dir = runtime_dir("rt-by");
+++    let out = under(&r, &dir, Some("Host Operator"), &["approve", "demo", "--stage", "spec"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++    assert_eq!(lines(&dir.join("demo.jsonl"))[0]["by"], "Host Operator");
+++
+++    let r = gated("rt-by-no-runtime");
+++    let mut cmd = Command::new(BIN);
+++    sanitize_env(&mut cmd);
+++    let out = cmd
+++        .env_remove("KEEL_RUNTIME_APPROVALS")
+++        .env("KEEL_APPROVER", "Host Operator")
+++        .args(["approve", "demo", "--stage", "spec"])
+++        .current_dir(&r.dir)
+++        .output()
+++        .unwrap();
+++    assert!(out.status.success(), "{}", text(&out));
+++    assert_eq!(lines(&r.dir.join(WORKSPACE_LOG))[0]["by"], "Test Person");
+++}
+++
+++/// AC-6 — an export under a runtime carries the runtime log's bytes.
+++#[test]
+++fn a_bundle_carries_the_runtime_log() {
+++    let r = Repo::ready("rt-bundle");
+++    r.install_driver("noop", &noop_driver());
+++    r.run(&["run", "demo"]);
+++    let dir = runtime_dir("rt-bundle");
+++    std::fs::copy(r.dir.join(WORKSPACE_LOG), dir.join("demo.jsonl")).unwrap();
+++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "plan"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++    let runtime_bytes = std::fs::read(dir.join("demo.jsonl")).unwrap();
+++    assert_ne!(runtime_bytes, std::fs::read(r.dir.join(WORKSPACE_LOG)).unwrap());
+++
+++    let out = under(&r, &dir, None, &["export"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++    let archive = PathBuf::from(String::from_utf8_lossy(&out.stdout).trim());
+++    let file = std::fs::File::open(&archive).unwrap();
+++    let mut tar = tar::Archive::new(flate2::read::GzDecoder::new(file));
+++    let mut member = None;
+++    for e in tar.entries().unwrap() {
+++        let mut e = e.unwrap();
+++        if e.path().unwrap().to_string_lossy().trim_start_matches("./") == "demo/approvals.jsonl" {
+++            let mut bytes = Vec::new();
+++            std::io::Read::read_to_end(&mut e, &mut bytes).unwrap();
+++            assert!(member.is_none(), "two demo/approvals.jsonl members");
+++            member = Some(bytes);
+++        }
+++    }
+++    assert_eq!(member.expect("no demo/approvals.jsonl in the bundle"), runtime_bytes);
+++}
+++
+++/// AC-8 — `keel approve` says which log it appended to.
+++#[test]
+++fn approve_prints_the_runtime_path() {
+++    let r = gated("rt-print");
+++    let dir = runtime_dir("rt-print");
+++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
+++    assert!(out.status.success(), "{}", text(&out));
+++    let expected = format!("recorded in {}", dir.join("demo.jsonl").display());
+++    assert!(String::from_utf8_lossy(&out.stdout).contains(&expected), "{}", text(&out));
+++}
+diff --git a/.keel/runs/2026-11-30-000/evidence/lint.txt b/.keel/runs/2026-11-30-000/evidence/lint.txt
+new file mode 100644
+index 0000000..f68c665
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/lint.txt
+@@ -0,0 +1,2 @@
++$ cargo clippy --all-targets --quiet
++
+diff --git a/.keel/runs/2026-11-30-000/evidence/oracles.json b/.keel/runs/2026-11-30-000/evidence/oracles.json
+new file mode 100644
+index 0000000..577c409
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/oracles.json
+@@ -0,0 +1,82 @@
++{
++  "runs": [
++    {
++      "criterion": "AC-1",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest history_is_read_from_the_runtime_directory ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.23s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-2",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest a_workspace_approval_does_not_count_under_a_runtime ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.95s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-3",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest recording_appends_to_the_runtime_log_only ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-4",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest an_unwritable_runtime_log_records_nothing ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.95s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-5",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest by_comes_from_keel_approver ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.23s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-6",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest a_bundle_carries_the_runtime_log ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.27s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-7",
++      "kind": "cmd",
++      "oracle": "`cargo test --quiet` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "…\n...................................................................... 87/296\n....................................................................................... 174/296\n....................................................................................... 261/296\n...................................\ntest result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.71s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.27s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.53s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.52s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.26s\n\n\nrunning 10 tests\n..........\ntest result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.24s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s\n\n\nrunning 4 tests\n....\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s\n\n\nrunning 14 tests\n..............\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.29s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.42s\n\n\nrunning 15 tests\n...............\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.14s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.00s\n\n\nrunning 24 tests\n........................\ntest result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.21s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s\n\n\nrunning 2 tests\n..\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s\n\n\nrunning 34 tests\n..................................\ntest result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.71s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s"
++    },
++    {
++      "criterion": "AC-8",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest approve_prints_the_runtime_path ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.97s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.29s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-9",
++      "kind": "cmd",
++      "oracle": "`ls docs/decisions/0003-*.md` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "docs/decisions/0003-runtime-held-approvals.md"
++    }
++  ],
++  "criteria": 9,
++  "executed": 9,
++  "passed": 9,
++  "failed": 0,
++  "blocked": 0,
++  "human": 0
++}
+\ No newline at end of file
+diff --git a/.keel/runs/2026-11-30-000/evidence/ratchet.json b/.keel/runs/2026-11-30-000/evidence/ratchet.json
+new file mode 100644
+index 0000000..998c285
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/ratchet.json
+@@ -0,0 +1,14 @@
++[
++  {
++    "id": "clippy-warnings",
++    "direction": "down",
++    "value": 0,
++    "baseline": 0
++  },
++  {
++    "id": "tests-passing",
++    "direction": "up",
++    "value": 598,
++    "baseline": 358
++  }
++]
+\ No newline at end of file
+diff --git a/.keel/runs/2026-11-30-000/evidence/test.txt b/.keel/runs/2026-11-30-000/evidence/test.txt
+new file mode 100644
+index 0000000..4996fc3
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/test.txt
+@@ -0,0 +1,155 @@
++$ cargo test --quiet
++
++
++running 296 tests
++....................................................................................... 87/296
++....................................................................................... 174/296
++....................................................................................... 261/296
++...................................
++test result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.72s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.52s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.71s
++
++
++running 5 tests
++.....
++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s
++
++
++running 13 tests
++.............
++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.01s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.48s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.43s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.15s
++
++
++running 10 tests
++..........
++test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.55s
++
++
++running 4 tests
++....
++test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.20s
++
++
++running 25 tests
++.........................
++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.27s
++
++
++running 14 tests
++..............
++test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.00s
++
++
++running 13 tests
++.............
++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.17s
++
++
++running 15 tests
++...............
++test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.16s
++
++
++running 25 tests
++.........................
++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.91s
++
++
++running 24 tests
++........................
++test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.23s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
++
++
++running 2 tests
++..
++test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
++
++
++running 34 tests
++..................................
++test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.70s
++
++
++running 0 tests
++
++test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
++
++
++running 5 tests
++.....
++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
++
+diff --git a/.keel/runs/2026-11-30-000/evidence/tree.txt b/.keel/runs/2026-11-30-000/evidence/tree.txt
+new file mode 100644
+index 0000000..b8fb137
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/evidence/tree.txt
+@@ -0,0 +1 @@
++92164bee74088a7cf7cee5c1225ac45af998b979df7970e767cf7eecdb2cd7bd
+diff --git a/.keel/runs/2026-11-30-000/gates/G2.json b/.keel/runs/2026-11-30-000/gates/G2.json
+new file mode 100644
+index 0000000..2a88948
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/gates/G2.json
+@@ -0,0 +1,85 @@
++{
++  "schema": "keel.gate/1",
++  "gate": "G2",
++  "run": "2026-11-30-001",
++  "spec": "runtime-held-approvals",
++  "verdict": "fail",
++  "generated_at": "2026-11-30T06:37:35.783750+02:00",
++  "checks": [
++    {
++      "id": "build",
++      "verdict": "pass",
++      "detail": "`cargo build --quiet` exited 0",
++      "evidence": "evidence/build.txt"
++    },
++    {
++      "id": "test",
++      "verdict": "pass",
++      "detail": "`cargo test --quiet` exited 0",
++      "evidence": "evidence/test.txt"
++    },
++    {
++      "id": "lint",
++      "verdict": "pass",
++      "detail": "`cargo clippy --all-targets --quiet` exited 0",
++      "evidence": "evidence/lint.txt"
++    },
++    {
++      "id": "oracle-coverage",
++      "verdict": "pass",
++      "detail": "9/9 oracles pass (0 awaiting human judgement)",
++      "evidence": "evidence/oracles.json"
++    },
++    {
++      "id": "blast-radius",
++      "verdict": "pass",
++      "detail": "5 changed file(s) inside scope, 15 file(s) downstream",
++      "evidence": "evidence/diff-stat.txt"
++    },
++    {
++      "id": "line-budget",
++      "verdict": "fail",
++      "expected": "at most 300 lines of churn",
++      "actual": "323 lines — raise the budget deliberately or split the work",
++      "evidence": "evidence/diff-stat.txt"
++    },
++    {
++      "id": "baseline-ratchet",
++      "verdict": "pass",
++      "detail": "2 metric(s) held, 1 improved",
++      "evidence": "evidence/ratchet.json"
++    },
++    {
++      "id": "store-drift",
++      "verdict": "pass",
++      "detail": "4 projections current"
++    },
++    {
++      "id": "shared-stores",
++      "verdict": "pass",
++      "detail": "none configured"
++    },
++    {
++      "id": "lesson:L-0002",
++      "verdict": "pass",
++      "detail": "Changes MUST leave lint and the house rules clean. holds",
++      "from": "L-0002"
++    },
++    {
++      "id": "lesson:L-0003",
++      "verdict": "pass",
++      "detail": "Changes MUST build before the run ends. holds",
++      "from": "L-0003"
++    },
++    {
++      "id": "cargo-audit",
++      "verdict": "pass",
++      "detail": "no known advisories across 283 dependencies. 4 advisory warning(s) (unmaintained/yanked), not failing."
++    },
++    {
++      "id": "secrets",
++      "verdict": "pass",
++      "detail": "gitleaks found no credentials in the history or the working tree."
++    }
++  ]
++}
+diff --git a/.keel/runs/2026-11-30-000/run.json b/.keel/runs/2026-11-30-000/run.json
+new file mode 100644
+index 0000000..fd0229f
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/run.json
+@@ -0,0 +1,11 @@
++{
++  "schema": "keel.run/1",
++  "id": "2026-11-30-000",
++  "spec": "runtime-held-approvals",
++  "keel_version": "0.10.0",
++  "store_hash": "0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2",
++  "started_at": "2026-11-30T06:34:31.584521+02:00",
++  "finished_at": "2026-11-30T06:37:35.784762+02:00",
++  "verdict": "fail",
++  "base_commit": "6977c5345d9c150fdd8509e93b150d7405f1c6a2"
++}
+diff --git a/.keel/runs/2026-11-30-000/trajectory.jsonl b/.keel/runs/2026-11-30-000/trajectory.jsonl
+new file mode 100644
+index 0000000..66b71b3
+--- /dev/null
++++ b/.keel/runs/2026-11-30-000/trajectory.jsonl
+@@ -0,0 +1,20 @@
++{"t":"2026-11-30T06:34:31.584912+02:00","seq":1,"kind":"run_start","spec":"runtime-held-approvals","keel_version":"0.10.0","store_hash":"0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2"}
++{"t":"2026-11-30T06:34:31.585498+02:00","seq":2,"kind":"inject","source":".keel/store/steering/conventions.md","tokens":424,"bytes":1693}
++{"t":"2026-11-30T06:34:31.585520+02:00","seq":3,"kind":"inject","source":".keel/store/steering/tech.md","tokens":83,"bytes":329}
++{"t":"2026-11-30T06:34:31.585552+02:00","seq":4,"kind":"inject","source":".keel/store/steering/structure.md","tokens":6268,"bytes":25071}
++{"t":"2026-11-30T06:34:31.585929+02:00","seq":5,"kind":"inject","source":".keel/store/lessons/L-0001.md","tokens":96,"bytes":382}
++{"t":"2026-11-30T06:34:31.586211+02:00","seq":6,"kind":"inject","source":".keel/specs/runtime-held-approvals/spec.md","tokens":1233,"bytes":4930}
++{"t":"2026-11-30T06:34:31.912606+02:00","seq":7,"kind":"command","cmd":"cargo build --quiet","exit_code":0,"evidence":"evidence/build.txt"}
++{"t":"2026-11-30T06:35:16.363745+02:00","seq":8,"kind":"command","cmd":"cargo test --quiet","exit_code":0,"evidence":"evidence/test.txt"}
++{"t":"2026-11-30T06:35:19.880882+02:00","seq":9,"kind":"command","cmd":"cargo clippy --all-targets --quiet","exit_code":0,"evidence":"evidence/lint.txt"}
++{"t":"2026-11-30T06:36:15.273878+02:00","seq":10,"kind":"oracle","criterion":"AC-1","oracle":"`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273916+02:00","seq":11,"kind":"oracle","criterion":"AC-2","oracle":"`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273921+02:00","seq":12,"kind":"oracle","criterion":"AC-3","oracle":"`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273925+02:00","seq":13,"kind":"oracle","criterion":"AC-4","oracle":"`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273928+02:00","seq":14,"kind":"oracle","criterion":"AC-5","oracle":"`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273931+02:00","seq":15,"kind":"oracle","criterion":"AC-6","oracle":"`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273935+02:00","seq":16,"kind":"oracle","criterion":"AC-7","oracle":"`cargo test --quiet` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273938+02:00","seq":17,"kind":"oracle","criterion":"AC-8","oracle":"`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:36:15.273941+02:00","seq":18,"kind":"oracle","criterion":"AC-9","oracle":"`ls docs/decisions/0003-*.md` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:37:35.784367+02:00","seq":19,"kind":"gate","gate":"G2","verdict":"fail","result":"gates/G2.json"}
++{"t":"2026-11-30T06:37:35.784519+02:00","seq":20,"kind":"run_end","verdict":"fail","duration_ms":184253}
+diff --git a/.keel/runs/2026-11-30-001/evidence/build.txt b/.keel/runs/2026-11-30-001/evidence/build.txt
+new file mode 100644
+index 0000000..01700b6
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/evidence/build.txt
+@@ -0,0 +1,2 @@
++$ cargo build --quiet
++
+diff --git a/.keel/runs/2026-11-30-001/evidence/diff-stat.txt b/.keel/runs/2026-11-30-001/evidence/diff-stat.txt
+new file mode 100644
+index 0000000..23a7054
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/evidence/diff-stat.txt
+@@ -0,0 +1,31 @@
++     8      0  .keel/chain.jsonl
++     3      3  .keel/lesson-usage.json
++     2      0  .keel/runs/2026-11-30-000/evidence/build.txt
++    20      0  .keel/runs/2026-11-30-000/evidence/diff-stat.txt
++  1038      0  .keel/runs/2026-11-30-000/evidence/diff.patch
++     2      0  .keel/runs/2026-11-30-000/evidence/lint.txt
++    82      0  .keel/runs/2026-11-30-000/evidence/oracles.json
++    14      0  .keel/runs/2026-11-30-000/evidence/ratchet.json
++   155      0  .keel/runs/2026-11-30-000/evidence/test.txt
++     1      0  .keel/runs/2026-11-30-000/evidence/tree.txt
++    85      0  .keel/runs/2026-11-30-000/gates/G2.json
++    11      0  .keel/runs/2026-11-30-000/run.json
++    20      0  .keel/runs/2026-11-30-000/trajectory.jsonl
++     2      0  .keel/runs/2026-11-30-001/evidence/build.txt
++     2      0  .keel/runs/2026-11-30-001/evidence/lint.txt
++    82      0  .keel/runs/2026-11-30-001/evidence/oracles.json
++   157      0  .keel/runs/2026-11-30-001/evidence/test.txt
++     9      0  .keel/runs/2026-11-30-001/run.json
++    18      0  .keel/runs/2026-11-30-001/trajectory.jsonl
++     2      0  .keel/specs/runtime-held-approvals/approvals.jsonl
++    95      0  .keel/specs/runtime-held-approvals/gates/G1.json
++   125      0  .keel/specs/runtime-held-approvals/plan.md
++     1      1  .keel/specs/runtime-held-approvals/spec.md
++    34      0  .keel/specs/runtime-held-approvals/tasks.md
++    58      0  docs/decisions/0003-runtime-held-approvals.md
++    46      5  src/approval.rs
++     1      1  src/cmd/approve.rs
++     9      0  src/evidence/mod.rs
++   184      0  tests/runtime_approvals.rs
++
++29 file(s), +2266 -10 (2276 lines of churn) against 6977c5345d9c150fdd8509e93b150d7405f1c6a2
+diff --git a/.keel/runs/2026-11-30-001/evidence/lint.txt b/.keel/runs/2026-11-30-001/evidence/lint.txt
+new file mode 100644
+index 0000000..f68c665
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/evidence/lint.txt
+@@ -0,0 +1,2 @@
++$ cargo clippy --all-targets --quiet
++
+diff --git a/.keel/runs/2026-11-30-001/evidence/oracles.json b/.keel/runs/2026-11-30-001/evidence/oracles.json
+new file mode 100644
+index 0000000..d59a673
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/evidence/oracles.json
+@@ -0,0 +1,82 @@
++{
++  "runs": [
++    {
++      "criterion": "AC-1",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest history_is_read_from_the_runtime_directory ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.23s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.22s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-2",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest a_workspace_approval_does_not_count_under_a_runtime ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.98s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-3",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest recording_appends_to_the_runtime_log_only ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-4",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest an_unwritable_runtime_log_records_nothing ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.96s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-5",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\n  approved spec stage of `demo` as Test Person (80b970282058)\n  recorded in .keel/specs/demo/approvals.jsonl\ntest by_comes_from_keel_approver ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.23s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-6",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest a_bundle_carries_the_runtime_log ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 1.27s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-7",
++      "kind": "cmd",
++      "oracle": "`cargo test --quiet` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "…\n........................................................ 174/296\n....................................................................................... 261/296\n...................................\ntest result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.73s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.62s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.52s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.52s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.48s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.88s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.57s\n\n\nrunning 9 tests\n.........\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.21s\n\n\nrunning 10 tests\n..........\ntest result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.08s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.58s\n\n\nrunning 4 tests\n....\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.31s\n\n\nrunning 14 tests\n..............\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.13s\n\n\nrunning 13 tests\n.............\ntest result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.22s\n\n\nrunning 15 tests\n...............\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.19s\n\n\nrunning 25 tests\n.........................\ntest result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.12s\n\n\nrunning 24 tests\n........................\ntest result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.42s\n\n\nrunning 6 tests\n......\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s\n\n\nrunning 8 tests\n........\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s\n\n\nrunning 7 tests\n.....  approved spec stage of `demo` as Test Person (80b970282058)\n  recorded in .keel/specs/demo/approvals.jsonl\n..\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s\n\n\nrunning 2 tests\n..\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s\n\n\nrunning 34 tests\n..................................\ntest result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.77s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\n.......\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.92s\n\n\nrunning 5 tests\n.....\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s"
++    },
++    {
++      "criterion": "AC-8",
++      "kind": "cmd",
++      "oracle": "`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "\nrunning 1 test\ntest approve_prints_the_runtime_path ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.95s\n\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.30s\n     Running tests/runtime_approvals.rs (target/debug/deps/runtime_approvals-eaa92cea13f321d6)"
++    },
++    {
++      "criterion": "AC-9",
++      "kind": "cmd",
++      "oracle": "`ls docs/decisions/0003-*.md` exits 0",
++      "outcome": "pass",
++      "exit_code": 0,
++      "output": "docs/decisions/0003-runtime-held-approvals.md"
++    }
++  ],
++  "criteria": 9,
++  "executed": 9,
++  "passed": 9,
++  "failed": 0,
++  "blocked": 0,
++  "human": 0
++}
+\ No newline at end of file
+diff --git a/.keel/runs/2026-11-30-001/evidence/test.txt b/.keel/runs/2026-11-30-001/evidence/test.txt
+new file mode 100644
+index 0000000..f2046e5
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/evidence/test.txt
+@@ -0,0 +1,157 @@
++$ cargo test --quiet
++
++
++running 296 tests
++....................................................................................... 87/296
++....................................................................................... 174/296
++....................................................................................... 261/296
++...................................
++test result: ok. 296 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.89s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.53s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.74s
++
++
++running 5 tests
++.....
++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s
++
++
++running 13 tests
++.............
++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.24s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.71s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s
++
++
++running 9 tests
++.........
++test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.21s
++
++
++running 10 tests
++..........
++test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.07s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.96s
++
++
++running 4 tests
++....
++test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
++
++
++running 25 tests
++.........................
++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
++
++
++running 14 tests
++..............
++test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.15s
++
++
++running 13 tests
++.............
++test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.23s
++
++
++running 15 tests
++...............
++test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.31s
++
++
++running 25 tests
++.........................
++test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.02s
++
++
++running 24 tests
++........................
++test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.34s
++
++
++running 6 tests
++......
++test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s
++
++
++running 8 tests
++........
++test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.63s
++
++
++running 7 tests
++.....  approved spec stage of `demo` as Test Person (80b970282058)
++  recorded in .keel/specs/demo/approvals.jsonl
++..
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
++
++
++running 2 tests
++..
++test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
++
++
++running 34 tests
++..................................
++test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.64s
++
++
++running 0 tests
++
++test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
++
++
++running 7 tests
++.......
++test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.94s
++
++
++running 5 tests
++.....
++test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
++
+diff --git a/.keel/runs/2026-11-30-001/run.json b/.keel/runs/2026-11-30-001/run.json
+new file mode 100644
+index 0000000..390b814
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/run.json
+@@ -0,0 +1,9 @@
++{
++  "schema": "keel.run/1",
++  "id": "2026-11-30-001",
++  "spec": "runtime-held-approvals",
++  "keel_version": "0.10.0",
++  "store_hash": "0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2",
++  "started_at": "2026-11-30T06:38:31.427972+02:00",
++  "base_commit": "6977c5345d9c150fdd8509e93b150d7405f1c6a2"
++}
+diff --git a/.keel/runs/2026-11-30-001/trajectory.jsonl b/.keel/runs/2026-11-30-001/trajectory.jsonl
+new file mode 100644
+index 0000000..06c7619
+--- /dev/null
++++ b/.keel/runs/2026-11-30-001/trajectory.jsonl
+@@ -0,0 +1,18 @@
++{"t":"2026-11-30T06:38:31.428385+02:00","seq":1,"kind":"run_start","spec":"runtime-held-approvals","keel_version":"0.10.0","store_hash":"0da95b9f1779ca0832d7544fbfb6a5e9e5a358923897140fa1a19b15b7352cf2"}
++{"t":"2026-11-30T06:38:31.428983+02:00","seq":2,"kind":"inject","source":".keel/store/steering/conventions.md","tokens":424,"bytes":1693}
++{"t":"2026-11-30T06:38:31.429011+02:00","seq":3,"kind":"inject","source":".keel/store/steering/tech.md","tokens":83,"bytes":329}
++{"t":"2026-11-30T06:38:31.429050+02:00","seq":4,"kind":"inject","source":".keel/store/steering/structure.md","tokens":6268,"bytes":25071}
++{"t":"2026-11-30T06:38:31.429476+02:00","seq":5,"kind":"inject","source":".keel/store/lessons/L-0001.md","tokens":96,"bytes":382}
++{"t":"2026-11-30T06:38:31.429556+02:00","seq":6,"kind":"inject","source":".keel/specs/runtime-held-approvals/spec.md","tokens":1233,"bytes":4930}
++{"t":"2026-11-30T06:38:31.601435+02:00","seq":7,"kind":"command","cmd":"cargo build --quiet","exit_code":0,"evidence":"evidence/build.txt"}
++{"t":"2026-11-30T06:39:19.189250+02:00","seq":8,"kind":"command","cmd":"cargo test --quiet","exit_code":0,"evidence":"evidence/test.txt"}
++{"t":"2026-11-30T06:39:22.746800+02:00","seq":9,"kind":"command","cmd":"cargo clippy --all-targets --quiet","exit_code":0,"evidence":"evidence/lint.txt"}
++{"t":"2026-11-30T06:40:18.165052+02:00","seq":10,"kind":"oracle","criterion":"AC-1","oracle":"`cargo test --test runtime_approvals history_is_read_from_the_runtime_directory` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165082+02:00","seq":11,"kind":"oracle","criterion":"AC-2","oracle":"`cargo test --test runtime_approvals a_workspace_approval_does_not_count_under_a_runtime` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165087+02:00","seq":12,"kind":"oracle","criterion":"AC-3","oracle":"`cargo test --test runtime_approvals recording_appends_to_the_runtime_log_only` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165090+02:00","seq":13,"kind":"oracle","criterion":"AC-4","oracle":"`cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165093+02:00","seq":14,"kind":"oracle","criterion":"AC-5","oracle":"`cargo test --test runtime_approvals by_comes_from_keel_approver` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165096+02:00","seq":15,"kind":"oracle","criterion":"AC-6","oracle":"`cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165101+02:00","seq":16,"kind":"oracle","criterion":"AC-7","oracle":"`cargo test --quiet` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165104+02:00","seq":17,"kind":"oracle","criterion":"AC-8","oracle":"`cargo test --test runtime_approvals approve_prints_the_runtime_path` exits 0","verdict":"pass","exit_code":0}
++{"t":"2026-11-30T06:40:18.165110+02:00","seq":18,"kind":"oracle","criterion":"AC-9","oracle":"`ls docs/decisions/0003-*.md` exits 0","verdict":"pass","exit_code":0}
+diff --git a/.keel/specs/runtime-held-approvals/approvals.jsonl b/.keel/specs/runtime-held-approvals/approvals.jsonl
+new file mode 100644
+index 0000000..c251c47
+--- /dev/null
++++ b/.keel/specs/runtime-held-approvals/approvals.jsonl
+@@ -0,0 +1,2 @@
++{"schema":"keel.approval/1","stage":"spec","decision":"approved","artefact_hash":"3fc486e11729eea3d97c1a9fc62e4fed60f45970cc3deaeb6ce78d91ebc16b97","gate_verdict":"pass","by":"Dane Balia","at":"2026-11-30T06:09:08.816233+02:00"}
++{"schema":"keel.approval/1","stage":"plan","decision":"approved","artefact_hash":"9624136f5ad93d31dff17b46361a14ac14552062916a73804ed3f895d43c623b","gate_verdict":"pass","by":"Dane Balia","at":"2026-11-30T06:28:56.387155+02:00"}
+diff --git a/.keel/specs/runtime-held-approvals/gates/G1.json b/.keel/specs/runtime-held-approvals/gates/G1.json
+new file mode 100644
+index 0000000..33f6adc
+--- /dev/null
++++ b/.keel/specs/runtime-held-approvals/gates/G1.json
+@@ -0,0 +1,95 @@
++{
++  "schema": "keel.gate/1",
++  "gate": "G1",
++  "run": "2026-11-30-000",
++  "spec": "runtime-held-approvals",
++  "verdict": "pass",
++  "generated_at": "2026-11-30T06:24:08.368516+02:00",
++  "checks": [
++    {
++      "id": "schema",
++      "verdict": "pass",
++      "detail": "PLAN-0024 + TASKS-0024"
++    },
++    {
++      "id": "g0-passed",
++      "verdict": "pass",
++      "detail": "G0 passed in run 2026-11-21-000"
++    },
++    {
++      "id": "spec-approved",
++      "verdict": "pass",
++      "detail": "approved by Dane Balia"
++    },
++    {
++      "id": "tasks-present",
++      "verdict": "pass",
++      "detail": "4/15 tasks"
++    },
++    {
++      "id": "task-ids-unique",
++      "verdict": "pass",
++      "detail": "no duplicate task ids"
++    },
++    {
++      "id": "task-fields",
++      "verdict": "pass",
++      "detail": "all task fields recognised"
++    },
++    {
++      "id": "task-criterion-traceability",
++      "verdict": "pass",
++      "detail": "4 tasks all traced"
++    },
++    {
++      "id": "criteria-covered",
++      "verdict": "pass",
++      "detail": "9/9 criteria have a task"
++    },
++    {
++      "id": "task-budgets",
++      "verdict": "pass",
++      "detail": "all 4 tasks budgeted, total 290 lines"
++    },
++    {
++      "id": "total-budget",
++      "verdict": "pass",
++      "detail": "290/300 lines"
++    },
++    {
++      "id": "task-exit-conditions",
++      "verdict": "pass",
++      "detail": "every task states when it is done"
++    },
++    {
++      "id": "task-dependencies",
++      "verdict": "pass",
++      "detail": "3 wave(s), widths 1/2/1"
++    },
++    {
++      "id": "wave-isolation",
++      "verdict": "pass",
++      "detail": "3 wave(s), no file claimed twice within one"
++    },
++    {
++      "id": "task-files-in-scope",
++      "verdict": "pass",
++      "detail": "all task files inside the declared scope"
++    },
++    {
++      "id": "rollback-stated",
++      "verdict": "pass",
++      "detail": "git revert"
++    },
++    {
++      "id": "blast-radius-declared",
++      "verdict": "pass",
++      "detail": "15 file(s) at depth 2, 4568 lines"
++    },
++    {
++      "id": "blast-radius-current",
++      "verdict": "pass",
++      "detail": "15 files, 4568 lines — matches a fresh computation — no indexed file matches src/runtime/mod.rs, tests/runtime_approvals.rs, docs/decisions/0003-*.md (new files, or a typo)"
++    }
++  ]
++}
+diff --git a/.keel/specs/runtime-held-approvals/plan.md b/.keel/specs/runtime-held-approvals/plan.md
+new file mode 100644
+index 0000000..f8a3911
+--- /dev/null
++++ b/.keel/specs/runtime-held-approvals/plan.md
+@@ -0,0 +1,125 @@
++---
++id: PLAN-0024
++slug: runtime-held-approvals
++schema: keel.plan/1
++blast:
++  depth: 2
++  declared:
++  - src/approval.rs
++  - src/cmd/approve.rs
++  - src/evidence/mod.rs
++  - src/runtime/mod.rs
++  - tests/runtime_approvals.rs
++  - docs/decisions/0003-*.md
++  computed:
++  - src/approval.rs
++  - src/evidence/mod.rs
++  - src/cmd/approve.rs
++  - src/report/mod.rs
++  - src/main.rs
++  - src/pipeline.rs
++  - src/gate/g1.rs
++  - src/cmd/mod.rs
++  - src/gate/g3.rs
++  - src/cmd/next.rs
++  - src/cmd/doctor.rs
++  - src/gate/mod.rs
++  - src/serve/mod.rs
++  - src/report/insights.rs
++  - src/cmd/report.rs
++  computed_lines: 4568
++rollback: git revert
++verified_at: 2026-11-30
++---
++
++# Design — runtime-held-approvals
++
++## Approach
++
++The seam is `log_path` in `src/approval.rs`. Every reader of a decision
++(`history`, and through it `latest`, `standing`, G1, G3, `next`, `report`,
++`metrics`) and the one writer (`record_with`) already go through it, so one
++switch there moves the whole log. `log_path` becomes public and returns
++`$KEEL_RUNTIME_APPROVALS/<slug>.jsonl` when that variable names a
++directory, and `.keel/specs/<slug>/approvals.jsonl` otherwise. The constant
++`RUNTIME_APPROVALS_ENV` sits beside `APPROVAL_SCHEMA`, with the same
++`cfg(test)` guard `chain::sink_path` uses, so in-crate unit tests run inside
++a moor sandbox never inherit the sandbox's directory.
++
++`record_with` changes in three ways under a runtime:
++
++- It does not `create_dir_all`. The directory is the runtime's to make; if
++  it is missing or unwritable the append fails, the error names the path,
++  and the function returns before the chain entry is written (AC-4). The
++  order is already write-then-chain, which this relies on.
++- `chain::record` gets `Spec::dir(paths, slug)` as its `near` path instead
++  of the log path. Today they share ancestors, so nothing changes without a
++  runtime. With the log in `/run/moor/approvals`, `chain::record` would find
++  no `.keel/` above it and silently record nothing, which is the bug this
++  avoids.
++- `by` comes from `KEEL_APPROVER` when it is set and the runtime directory
++  is set (AC-5). `current_user` is unchanged otherwise.
++
++`src/cmd/approve.rs` prints `paths.rel(&approval::log_path(..))` instead of
++rebuilding the workspace path (AC-8). `rel` leaves an absolute path outside
++the repo as it is.
++
++`src/evidence/mod.rs` collects the spec directory as now, then, under a
++runtime, drops any `<slug>/approvals.jsonl` member and adds the runtime
++log's bytes under that name when the file exists (AC-6). The verifier in
++`src/evidence/verify.rs` already reads that member name, so it needs no
++change.
++
++`src/runtime/mod.rs` is in the declared scope but needs no change: the
++attestation and the approval log are separate contracts, and the variable
++lives with the code that reads it.
++
++All new tests go in `tests/runtime_approvals.rs`, which spawns the real
++binary through `tests/support.rs` with the two variables set explicitly. The
++unwritable case uses a directory with mode 0555, and skips with a message
++when the tests run as root, where mode bits don't stop a write.
++
++Risk: keel developed inside a moor sandbox. Once moor sets
++`KEEL_RUNTIME_APPROVALS` for every sandbox (moor SPEC-0027), keel's other
++integration tests, spawned from that sandbox, would inherit it and try to
++write approvals into a directory the agent cannot write.
++`tests/support.rs::sanitize_env` should strip both variables, as it already
++strips `KEEL_CHAIN_SINK`. That file is outside this spec's scope, so it is
++a two-line follow-up to land before moor 0.12.0 sets the variable, not part
++of this change.
++
++Tasks: T-1 moves the log and the others build on it. T-2 and T-3 share
++`tests/runtime_approvals.rs`, so T-3 follows T-2; T-4 runs beside T-2.
++
++## Blast radius
++
++<!-- generated by `keel plan`; edits here are overwritten -->
++
++Computed from the import graph at depth 2: **15 files, 4568 lines**.
++
++| depth | file | lines |
++| --- | --- | --- |
++| scope | `src/approval.rs` | 340 |
++| scope | `src/evidence/mod.rs` | 285 |
++| scope | `src/cmd/approve.rs` | 203 |
++| +1 | `src/report/mod.rs` | 156 |
++| +1 | `src/main.rs` | 563 |
++| +1 | `src/pipeline.rs` | 284 |
++| +1 | `src/gate/g1.rs` | 526 |
++| +1 | `src/cmd/mod.rs` | 23 |
++| +1 | `src/gate/g3.rs` | 127 |
++| +1 | `src/cmd/next.rs` | 475 |
++| +1 | `src/cmd/doctor.rs` | 296 |
++| +2 | `src/gate/mod.rs` | 375 |
++| +2 | `src/serve/mod.rs` | 447 |
++| +2 | `src/report/insights.rs` | 266 |
++| +2 | `src/cmd/report.rs` | 202 |
++
++_Scope globs matching no indexed file (new files, or a typo): src/runtime/mod.rs, tests/runtime_approvals.rs, docs/decisions/0003-*.md_
++
++
++## Rollback
++
++`git revert` of the merge. The change is inert unless `KEEL_RUNTIME_APPROVALS`
++is set, and no released runtime sets it yet, so reverting loses no decisions:
++any written under a runtime stay in the runtime's own directory.
+diff --git a/.keel/specs/runtime-held-approvals/tasks.md b/.keel/specs/runtime-held-approvals/tasks.md
+new file mode 100644
+index 0000000..f0a5032
+--- /dev/null
++++ b/.keel/specs/runtime-held-approvals/tasks.md
+@@ -0,0 +1,34 @@
++---
++id: TASKS-0024
++slug: runtime-held-approvals
++schema: keel.tasks/1
++---
++
++# Tasks
++
++### T-1 the approval log moves to the runtime's directory
++- criteria: AC-1, AC-2, AC-3, AC-7, AC-8
++- files: src/approval.rs, src/cmd/approve.rs, tests/runtime_approvals.rs
++- budget: 120
++- exit: `cargo test --test runtime_approvals history_is_read_from_the_runtime_directory a_workspace_approval_does_not_count_under_a_runtime recording_appends_to_the_runtime_log_only approve_prints_the_runtime_path` exits 0, and `cargo test --quiet` exits 0
++
++### T-2 an unwritable runtime log fails closed, and the runtime names the approver
++- criteria: AC-4, AC-5
++- files: src/approval.rs, tests/runtime_approvals.rs
++- depends_on: T-1
++- budget: 70
++- exit: `cargo test --test runtime_approvals an_unwritable_runtime_log_records_nothing by_comes_from_keel_approver` exits 0
++
++### T-3 a bundle carries the runtime log
++- criteria: AC-6
++- files: src/evidence/mod.rs, tests/runtime_approvals.rs
++- depends_on: T-2
++- budget: 60
++- exit: `cargo test --test runtime_approvals a_bundle_carries_the_runtime_log` exits 0
++
++### T-4 ADR 0003 records the decision
++- criteria: AC-9
++- files: docs/decisions/0003-runtime-held-approvals.md
++- depends_on: T-1
++- budget: 40
++- exit: `ls docs/decisions/0003-*.md` exits 0
+diff --git a/docs/decisions/0003-runtime-held-approvals.md b/docs/decisions/0003-runtime-held-approvals.md
+new file mode 100644
+index 0000000..49944f7
+--- /dev/null
++++ b/docs/decisions/0003-runtime-held-approvals.md
+@@ -0,0 +1,58 @@
++# ADR-0003: Under a runtime, approvals live where the runtime puts them
++
++**Status:** Accepted
++**Date:** 2026-11-30
++
++## Context
++
++An approval is only worth what it costs to forge. keel appends every
++decision to `.keel/specs/<slug>/approvals.jsonl` in the working tree and
++takes `by` from `git config user.name`. Under a runtime such as Moor, the
++agent that builds the spec shares that working tree and has a shell, and the
++runtime forwards the operator's git identity into the sandbox. So the agent
++can run `keel approve <slug> --stage plan` and write an entry that names the
++operator and passes every gate. The record says a human decided when none
++did.
++
++keel cannot stop this by itself: a process with keel's user and directory
++can do anything keel can. ADR-0001 met the same problem for the chain and
++answered it by who holds the pen, not by hashing.
++
++## Decision
++
++1. **The runtime names the location.** When `KEEL_RUNTIME_APPROVALS` names a
++   directory, keel reads a spec's decisions only from `<dir>/<slug>.jsonl` and
++   appends only there. The workspace log is ignored, whatever it holds: under
++   a runtime it is exactly what the agent could have written.
++
++2. **Write permission is the runtime's to enforce, not keel's.** keel does not
++   create the directory or check who owns it. The runtime makes it writable
++   only by a user the agent is not (Moor: a root-owned tmpfs at
++   `/run/moor/approvals`, recorded by `docker exec -u root`). If keel can't
++   append, it fails, names the path, and writes no chain entry: a decision
++   that didn't land must not look as if it did.
++
++3. **The runtime names the approver.** With the directory set,
++   `KEEL_APPROVER` is the decision's `by`. Inside a sandbox, git's
++   `user.name` is whatever was forwarded, which the agent can claim as well.
++   Without the directory, `KEEL_APPROVER` is ignored.
++
++4. **The bundle ships the decisions that counted.** `keel export` writes the
++   runtime log's bytes as `<slug>/approvals.jsonl`, so a verifier checks the
++   log the gates read, not a workspace file under the same name.
++
++5. **Nothing changes without a runtime.** With the variable unset, keel reads
++   and writes the workspace log exactly as before.
++
++## Consequences
++
++- A runtime that sets the variable keeps the log: it persists and restores
++  it across restarts, as Moor does from a host copy. One that forgets to
++  make the directory gets approvals that always fail, never ones that
++  silently succeed.
++- Workspace decisions made before a runtime set the variable stop counting.
++  Carrying them over is the runtime's call: only it can tell an operator's
++  decision from an agent's.
++- Integration tests spawn keel with the parent's environment, so
++  `tests/support.rs::sanitize_env` must strip both variables before keel's
++  own tests run inside a runtime that sets them.
+diff --git a/tests/runtime_approvals.rs b/tests/runtime_approvals.rs
+new file mode 100644
+index 0000000..ad855f9
+--- /dev/null
++++ b/tests/runtime_approvals.rs
+@@ -0,0 +1,184 @@
++//! Oracles for SPEC-0024 `runtime-held-approvals`.
++
++mod support;
++
++use serde_json::Value;
++use std::path::{Path, PathBuf};
++use std::process::{Command, Output};
++use support::{BIN, Repo, noop_driver, sanitize_env, unique_dir};
++
++/// A directory standing in for the one a runtime holds, outside the repo as
++/// moor's `/run/moor/approvals` is.
++fn runtime_dir(name: &str) -> PathBuf {
++    let dir = unique_dir(&format!("{name}-runtime"));
++    let _ = std::fs::remove_dir_all(&dir);
++    std::fs::create_dir_all(&dir).unwrap();
++    dir
++}
++
++/// keel in `r`, under the runtime at `dir`, optionally naming the approver.
++fn under(r: &Repo, dir: &Path, approver: Option<&str>, args: &[&str]) -> Output {
++    let mut cmd = Command::new(BIN);
++    sanitize_env(&mut cmd);
++    cmd.env_remove("KEEL_APPROVER").env("KEEL_RUNTIME_APPROVALS", dir);
++    if let Some(name) = approver {
++        cmd.env("KEEL_APPROVER", name);
++    }
++    cmd.args(args).current_dir(&r.dir).output().expect("running keel")
++}
++
++fn text(out: &Output) -> String {
++    format!("{}{}", String::from_utf8_lossy(&out.stdout), String::from_utf8_lossy(&out.stderr))
++}
++
++/// `under`, which must succeed; its stdout.
++fn ok_under(r: &Repo, dir: &Path, approver: Option<&str>, args: &[&str]) -> String {
++    let out = under(r, dir, approver, args);
++    assert!(out.status.success(), "keel {args:?} failed:\n{}", text(&out));
++    String::from_utf8_lossy(&out.stdout).to_string()
++}
++
++/// A repo whose spec has passed G0 and has no decision yet.
++fn gated(name: &str) -> Repo {
++    let r = Repo::bare(name);
++    r.write_spec();
++    r.ok(&["gate", "g0", "demo"]);
++    r
++}
++
++fn spec_state(json: &str) -> String {
++    let v: Value = serde_json::from_str(json).unwrap();
++    v["standing"]["spec"]["state"].as_str().unwrap().to_string()
++}
++
++fn lines(path: &Path) -> Vec<Value> {
++    std::fs::read_to_string(path).unwrap_or_default().lines().map(|l| serde_json::from_str(l).unwrap()).collect()
++}
++
++const WORKSPACE_LOG: &str = ".keel/specs/demo/approvals.jsonl";
++
++/// AC-1 — under a runtime, history is read from `<dir>/<slug>.jsonl`, and a
++/// missing file is no decisions.
++#[test]
++fn history_is_read_from_the_runtime_directory() {
++    let r = gated("rt-read");
++    let dir = runtime_dir("rt-read");
++    assert_eq!(spec_state(&ok_under(&r, &dir, None, &["approvals", "demo", "--json"])), "absent");
++
++    // An approval made without a runtime, moved to where the runtime keeps it.
++    r.ok(&["approve", "demo", "--stage", "spec"]);
++    std::fs::rename(r.dir.join(WORKSPACE_LOG), dir.join("demo.jsonl")).unwrap();
++    assert_eq!(spec_state(&ok_under(&r, &dir, None, &["approvals", "demo", "--json"])), "current");
++}
++
++/// AC-2 — a decision in the workspace log does not count under a runtime.
++#[test]
++fn a_workspace_approval_does_not_count_under_a_runtime() {
++    let r = gated("rt-workspace");
++    let dir = runtime_dir("rt-workspace");
++    r.ok(&["approve", "demo", "--stage", "spec"]);
++    assert_eq!(spec_state(&r.ok(&["approvals", "demo", "--json"])), "current");
++    assert_eq!(spec_state(&ok_under(&r, &dir, None, &["approvals", "demo", "--json"])), "absent");
++}
++
++/// AC-3 — recording appends to the runtime log, leaves the workspace log
++/// alone, and still reaches the chain.
++#[test]
++fn recording_appends_to_the_runtime_log_only() {
++    let r = gated("rt-write");
++    let dir = runtime_dir("rt-write");
++    let chain_before = r.read(".keel/chain.jsonl").lines().count();
++
++    ok_under(&r, &dir, None, &["approve", "demo", "--stage", "spec", "--reject", "--note", "no"]);
++    ok_under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
++
++    let log = lines(&dir.join("demo.jsonl"));
++    assert_eq!(log.len(), 2, "{log:?}");
++    assert_eq!(log[0]["decision"], "rejected");
++    assert_eq!(log[1]["decision"], "approved");
++    assert!(!r.exists(WORKSPACE_LOG), "the workspace log was created");
++
++    // Both decisions are chained in the repository, not lost for want of a
++    // `.keel/` above the runtime's directory.
++    let chain = r.read(".keel/chain.jsonl");
++    let approvals = chain.lines().skip(chain_before).filter(|l| l.contains("\"kind\":\"approval\"")).count();
++    assert_eq!(approvals, 2, "{chain}");
++}
++
++/// AC-4 — a runtime log that can't be appended to records nothing.
++#[test]
++fn an_unwritable_runtime_log_records_nothing() {
++    use std::os::unix::fs::PermissionsExt;
++    let r = gated("rt-closed");
++    let dir = runtime_dir("rt-closed");
++    std::fs::set_permissions(&dir, std::fs::Permissions::from_mode(0o555)).unwrap();
++    if std::fs::write(dir.join("probe"), "").is_ok() {
++        eprintln!("skipped: running as root, so mode bits don't stop a write");
++        return;
++    }
++    let chain_before = r.read(".keel/chain.jsonl");
++
++    let out = under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
++    assert!(!out.status.success(), "approve succeeded:\n{}", text(&out));
++    let log = dir.join("demo.jsonl");
++    assert!(text(&out).contains(&log.display().to_string()), "{}", text(&out));
++    assert!(!log.exists());
++    assert!(!r.exists(WORKSPACE_LOG));
++    assert_eq!(r.read(".keel/chain.jsonl"), chain_before, "a chain entry was written");
++
++    // A directory the runtime never made fails closed the same way.
++    let missing = dir.join("never-made");
++    let out = under(&r, &missing, None, &["approve", "demo", "--stage", "spec"]);
++    assert!(!out.status.success(), "approve succeeded:\n{}", text(&out));
++    assert!(!missing.exists());
++    std::fs::set_permissions(&dir, std::fs::Permissions::from_mode(0o755)).unwrap();
++}
++
++/// AC-5 — the runtime names the approver; without a runtime the name is ignored.
++#[test]
++fn by_comes_from_keel_approver() {
++    let r = gated("rt-by");
++    let dir = runtime_dir("rt-by");
++    ok_under(&r, &dir, Some("Host Operator"), &["approve", "demo", "--stage", "spec"]);
++    assert_eq!(lines(&dir.join("demo.jsonl"))[0]["by"], "Host Operator");
++
++    let r = gated("rt-by-no-runtime");
++    let mut cmd = Command::new(BIN);
++    sanitize_env(&mut cmd);
++    let approve = cmd.env("KEEL_APPROVER", "Host Operator").args(["approve", "demo", "--stage", "spec"]);
++    assert!(approve.current_dir(&r.dir).status().unwrap().success());
++    assert_eq!(lines(&r.dir.join(WORKSPACE_LOG))[0]["by"], "Test Person");
++}
++
++/// AC-6 — an export under a runtime carries the runtime log's bytes.
++#[test]
++fn a_bundle_carries_the_runtime_log() {
++    let r = Repo::ready("rt-bundle");
++    r.install_driver("noop", &noop_driver());
++    r.run(&["run", "demo"]);
++    let dir = runtime_dir("rt-bundle");
++    std::fs::copy(r.dir.join(WORKSPACE_LOG), dir.join("demo.jsonl")).unwrap();
++    ok_under(&r, &dir, None, &["approve", "demo", "--stage", "plan"]);
++    let runtime_bytes = std::fs::read(dir.join("demo.jsonl")).unwrap();
++    assert_ne!(runtime_bytes, std::fs::read(r.dir.join(WORKSPACE_LOG)).unwrap());
++
++    let archive = PathBuf::from(ok_under(&r, &dir, None, &["export"]).trim());
++    let mut tar = tar::Archive::new(flate2::read::GzDecoder::new(std::fs::File::open(&archive).unwrap()));
++    let mut members = tar.entries().unwrap().map(Result::unwrap).filter(|e| {
++        e.path().unwrap().to_string_lossy().trim_start_matches("./") == "demo/approvals.jsonl"
++    });
++    let mut member = Vec::new();
++    std::io::Read::read_to_end(&mut members.next().expect("no demo/approvals.jsonl in the bundle"), &mut member).unwrap();
++    assert!(members.next().is_none(), "two demo/approvals.jsonl members");
++    assert_eq!(member, runtime_bytes);
++}
++
++/// AC-8 — `keel approve` says which log it appended to.
++#[test]
++fn approve_prints_the_runtime_path() {
++    let r = gated("rt-print");
++    let dir = runtime_dir("rt-print");
++    let out = ok_under(&r, &dir, None, &["approve", "demo", "--stage", "spec"]);
++    let expected = format!("recorded in {}", dir.join("demo.jsonl").display());
++    assert!(out.contains(&expected), "{out}");
++}

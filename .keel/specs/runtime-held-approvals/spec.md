@@ -2,7 +2,7 @@
 id: SPEC-0024
 slug: runtime-held-approvals
 schema: keel.spec/1
-status: draft
+status: approved
 scope:
 - src/approval.rs
 - src/cmd/approve.rs
