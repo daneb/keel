@@ -19,7 +19,7 @@ jobs:
       matrix:
         target: [aarch64-apple-darwin, x86_64-apple-darwin]
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
@@ -41,9 +41,9 @@ jobs:
       - name: Skip without a token
         if: env.TAP_TOKEN == ''
         run: echo "HOMEBREW_TAP_TOKEN not set; update the tap by hand with update-cask.sh"
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         if: env.TAP_TOKEN != ''
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         if: env.TAP_TOKEN != ''
         with:
           repository: daneb/homebrew-tap
